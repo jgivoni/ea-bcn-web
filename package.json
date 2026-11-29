@@ -11,7 +11,8 @@
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro check",
-    "import-crawl": "node scripts/import-crawl.mjs"
+    "import-crawl": "node scripts/import-crawl.mjs",
+    "sync-luma": "node scripts/sync-luma.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
