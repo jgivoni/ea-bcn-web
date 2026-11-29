@@ -17,9 +17,9 @@ August has been a quiet month for EA Barcelona. Many people have been away on ho
 
 <div class="col" style="--start: 6; --span: 7">
 
-### EA Barcelona has a brand new website! 🎊
+### EA Barcelona launched its first website 🎊
 
-This is something that’s been in the pipeline for a while and has now finally been published (and you're on it right now!). It definitely isn’t perfect, but it exists! Feel free to explore it, and if you’d like to give us your feedback, you can do so via [this form](https://docs.google.com/forms/d/e/1FAIpQLSem1SsG2a7_ikBRh7F9C4ZcXr1XjI7Sl16nBD0Dc0kJUJsw_w/viewform?usp=sf_link). Thanks!
+In August 2024 we launched our first website. It had been in the pipeline for a while, and it definitely wasn’t perfect, but it existed!
 
 </div>
 

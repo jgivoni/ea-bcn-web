@@ -17,9 +17,9 @@ L'agost ha estat un mes tranquil per a EA Barcelona. Molta gent ha marxat de vac
 
 <div class="col" style="--start: 6; --span: 7">
 
-### EA Barcelona estrena pàgina web! 🎊
+### EA Barcelona va estrenar la seva primera pàgina web 🎊
 
-Això és una cosa que fa temps que està en procés i que finalment s'ha publicat (i l'estàs veient!). Clarament, no és perfecta, però existeix! No dubtis a explorar-la, i si vols fer-nos arribar els teus comentaris, pots fer-ho mitjançant [aquest formulari](https://docs.google.com/forms/d/e/1FAIpQLSem1SsG2a7_ikBRh7F9C4ZcXr1XjI7Sl16nBD0Dc0kJUJsw_w/viewform?usp=sf_link). Gràcies!
+L'agost de 2024 vam estrenar la nostra primera pàgina web. Feia temps que estava en procés, i clarament no era perfecta, però existia!
 
 </div>
 
