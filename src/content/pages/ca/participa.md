@@ -1,11 +1,11 @@
 ---
-title: "Contacte"
+title: "Participa"
 key: "get-involved"
 ---
 
 # Vols implicar-te? Així és com pots fer-ho!
 
-Actualment, EA Barcelona l'organitzen la [Melanie Brennan](https://www.linkedin.com/in/melanie-anne-brennan/) i en [Anthony Lara](https://www.linkedin.com/in/anthonylarap/). No dubtis a escriure'ns directament a: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). Estem encantats de respondre correus electrònics en anglès, castellà i català!
+Actualment, EA Barcelona funciona íntegrament amb [voluntaris](/ca/voluntaris), amb la [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre) al capdavant. No dubtis a escriure'ns directament a: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). Estem encantats de respondre correus electrònics en anglès, castellà i català!
 
 I si vols saber més sobre com pots implicar-te a EA Barcelona, llegeix la nostra guia d'acollida a continuació.
 
@@ -15,7 +15,9 @@ _Última actualització: febrer de 2026._
 
 ### Què és Effective Altruism Barcelona?
 
-L'Altruisme Eficaç (EA) és un camp de recerca i una comunitat global que té com a objectiu trobar les millors maneres d'ajudar l'altri i posar-les en pràctica. Effective Altruism Barcelona és el grup local dedicat a explorar com podem tenir el màxim impacte positiu al món des de Barcelona. **La nostra missió és fomentar la col·laboració, la innovació i la discussió reflexiva al voltant d'alguns dels reptes globals més urgents.**
+Effective Altruism Barcelona és el grup local dedicat a explorar com podem tenir el màxim impacte positiu al món des de Barcelona. **La nostra missió és fomentar la col·laboració, la innovació i la discussió reflexiva al voltant d'alguns dels reptes globals més urgents.**
+
+Per saber què és l'altruisme eficaç (EA), llegeix la pàgina [Qui som](/ca/qui-som).
 
 Tant si ets nou a l'altruisme eficaç com si ja en coneixes els principis, som aquí per ajudar-te a aprendre, connectar i actuar.
 

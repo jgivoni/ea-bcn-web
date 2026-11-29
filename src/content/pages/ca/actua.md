@@ -41,4 +41,4 @@ Creiem que pots tenir el màxim impacte aprofitant amb cura la teva carrera, els
 
 </div>
 
-<a class="button" href="/ca/contacte">Vull implicar-me</a>
+<a class="button" href="/ca/participa">Vull implicar-me</a>

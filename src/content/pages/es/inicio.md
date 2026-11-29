@@ -13,12 +13,14 @@ cards:
     href: "/es/actúa"
     image: "action"
   - title: "Únete a nuestra comunidad"
-    text: "Ven a un evento en Barcelona o lee más sobre nuestras actividades recientes"
-    href: "/es/eventos/próximos-eventos"
+    text: "Conócenos en un evento en Barcelona, o descubre cómo participar"
+    href: "/es/participa"
     image: "community"
 cta:
-  label: "Más información"
-  href: "/es/sobre-nosotros"
+  label: "Consulta los próximos eventos"
+  href: "/es/eventos/próximos-eventos"
 ---
 
 Nos preocupamos por resolver los **problemas más urgentes del mundo**. Ya sea pobreza extrema, ganadería intensiva o inteligencia artificial desalineada, nos apasiona **aprender, tomar medidas efectivas y crecer juntos en el proceso**.
+
+Somos la comunidad de altruismo eficaz de Barcelona, gestionada íntegramente por [voluntarios](/es/voluntarios).

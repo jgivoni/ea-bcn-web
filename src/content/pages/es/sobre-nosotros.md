@@ -5,6 +5,8 @@ key: "about"
 
 # El altruismo eficaz es una filosofía y una comunidad global que tiene como objetivo encontrar las mejores formas de ayudar a los demás y ponerlas en práctica.
 
+## Aprende sobre el altruismo eficaz
+
 Si eres nuevo en el concepto de Altruismo Eficaz, te recomendamos que comiences por aquí:
 
 ### Vídeos
@@ -86,6 +88,9 @@ Si eres nuevo en el concepto de Altruismo Eficaz, te recomendamos que comiences 
 
 Nuestro objetivo es ofrecer oportunidades para conocer los problemas más urgentes del mundo y apoyar a las personas que desean trabajar para resolverlos desde Barcelona. Organizamos charlas, grupos de discusión, coworking, encuentros sociales y mucho más.
 
+Actualmente, EA Barcelona funciona íntegramente con [voluntarios](/es/voluntarios), con [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre) al frente. Si quieres echar una mano, [descubre cómo participar](/es/participa).
+
+Nuestros eventos cambian de un mes a otro. Entre los más recientes hay charlas y presentaciones de libros, un curso introductorio, clubes de lectura, sesiones de coworking y veladas sociales, además de charlas sobre temas como las proteínas alternativas y la seguridad de la IA.
 ### Actividades
 
 <div class="cols">
@@ -116,6 +121,8 @@ Nuestro objetivo es ofrecer oportunidades para conocer los problemas más urgent
 
 </div>
 
+Echa un vistazo a los [próximos eventos](/es/eventos/pr%C3%B3ximos-eventos) o repasa los [eventos pasados](/es/eventos/eventos-pasados).
+
 ### Charlas
 
 <div class="cols">
@@ -134,7 +141,7 @@ Nuestro objetivo es ofrecer oportunidades para conocer los problemas más urgent
 
 </div>
 
-Anímate y únete a uno o más de nuestros canales sociales para mantenerte al día de lo que sucede en Barcelona.
+Anímate y únete a nuestra [comunidad de WhatsApp](/es/participa#3-únete-a-nuestra-comunidad-de-whatsapp), o síguenos en [LinkedIn](https://www.linkedin.com/company/effective-altruism-barcelona/) y [Luma](https://luma.com/eabcn), para mantenerte al día de lo que sucede en Barcelona.
 
 ## ¡Esperamos verte en un evento muy pronto!
 

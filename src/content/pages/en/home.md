@@ -13,12 +13,14 @@ cards:
     href: "/take-action"
     image: "action"
   - title: "Join our community"
-    text: "Come to an event in Barcelona or read more about our recent activities"
-    href: "/events/upcoming-events"
+    text: "Meet us at an event in Barcelona, or find out how to get involved"
+    href: "/get-involved"
     image: "community"
 cta:
-  label: "Learn more"
-  href: "/about"
+  label: "See our next events"
+  href: "/events/upcoming-events"
 ---
 
 We care about solving the **world's most pressing problems**. Whether it's extreme poverty, factory farming or misaligned artificial intelligence, we are passionate about **learning, taking effective action, and growing together in the process**.
+
+We are the effective altruism community in Barcelona, run entirely by [volunteers](/volunteers).

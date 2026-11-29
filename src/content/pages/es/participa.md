@@ -1,11 +1,11 @@
 ---
-title: "Contacto"
+title: "Participa"
 key: "get-involved"
 ---
 
 # ¿Quieres involucrarte? ¡Te contamos cómo!
 
-Actualmente, EA Barcelona está organizado por [Melanie Brennan](https://www.linkedin.com/in/melanie-anne-brennan/) y [Anthony Lara](https://www.linkedin.com/in/anthonylarap/). Anímate a escribirnos directamente en: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). ¡Estaremos encantados de responder correos electrónicos en inglés, español y catalán!
+Actualmente, EA Barcelona funciona íntegramente con [voluntarios](/es/voluntarios), con [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre) al frente. Anímate a escribirnos directamente en: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). ¡Estaremos encantados de responder correos electrónicos en inglés, español y catalán!
 
 Y si quieres saber más sobre cómo puedes involucrarte en EA Barcelona, lee nuestra guía de bienvenida a continuación.
 
@@ -15,7 +15,9 @@ _Última actualización: febrero de 2026._
 
 ### ¿Qué es Effective Altruism Barcelona?
 
-El altruismo eficaz (EA, por sus siglas en inglés) es un campo de investigación y una comunidad global que tiene como objetivo encontrar las mejores formas de ayudar a los demás y ponerlas en práctica. Effective Altruism Barcelona es el grupo local dedicado a explorar cómo podemos tener el mayor impacto positivo en el mundo desde Barcelona. **Nuestra misión es fomentar la colaboración, la innovación y el debate reflexivo en torno a algunos de los retos globales más urgentes.**
+Effective Altruism Barcelona es el grupo local dedicado a explorar cómo podemos tener el mayor impacto positivo en el mundo desde Barcelona. **Nuestra misión es fomentar la colaboración, la innovación y el debate reflexivo en torno a algunos de los retos globales más urgentes.**
+
+Para saber qué es el altruismo eficaz (EA, por sus siglas en inglés), lee la página [Sobre nosotros](/es/sobre-nosotros).
 
 Tanto si eres nuevo en el altruismo eficaz como si ya conoces sus principios, estamos aquí para ayudarte a aprender, conectar y actuar.
 

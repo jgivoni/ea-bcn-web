@@ -5,7 +5,7 @@ key: "get-involved"
 
 # Want to get involved? Here's how!
 
-EA Barcelona is currently being organised by [Melanie Brennan](https://www.linkedin.com/in/melanie-anne-brennan/) and [Anthony Lara](https://www.linkedin.com/in/anthonylarap/). Feel free to write to us directly at: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). We're happy to answer emails in English, Spanish and Catalan!
+EA Barcelona is currently run entirely by [volunteers](/volunteers), led by [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre). Feel free to write to us directly at: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). We're happy to answer emails in English, Spanish and Catalan!
 
 And if you'd like to learn more about how you can get involved with EA Barcelona, please read our onboarding guide below.
 
@@ -15,7 +15,9 @@ _Last updated February 2026._
 
 ### What is Effective Altruism Barcelona?
 
-Effective Altruism (EA) is a research field and a global community that aims to find the best ways to help others and put them into practice. Effective Altruism Barcelona is the local chapter dedicated to exploring how we can make the greatest positive impact in the world from Barcelona. **Our mission is to foster collaboration, innovation, and thoughtful discussion around some of the most pressing global challenges.**
+Effective Altruism Barcelona is the local chapter dedicated to exploring how we can make the greatest positive impact in the world from Barcelona. **Our mission is to foster collaboration, innovation, and thoughtful discussion around some of the most pressing global challenges.**
+
+To find out what effective altruism (EA) is, read our [About page](/about).
 
 Whether you’re new to effective altruism or already familiar with its principles, we’re here to help you learn, connect, and take action.
 

@@ -5,6 +5,8 @@ key: "about"
 
 # Effective Altruism is a philosophy and a global community that aims to find the best ways to help others and put them into practice.
 
+## Learn about effective altruism
+
 If you’re new to the concept of Effective Altruism, we recommend that you start here:
 
 ### Videos
@@ -86,6 +88,9 @@ If you’re new to the concept of Effective Altruism, we recommend that you star
 
 Our aim is to provide opportunities to learn about the world’s most urgent problems, and support for people who wish to work on solving them from Barcelona. We organise talks, discussion groups, coworking, social meetups and more.
 
+EA Barcelona is currently run entirely by [volunteers](/volunteers), led by [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre). If you would like to lend a hand, [find out how to get involved](/get-involved).
+
+Our events change from month to month. Recent ones include talks and book launches, an introductory fellowship, book clubs, coworking sessions and social evenings, as well as talks on topics such as alternative proteins and AI safety.
 ### Activities
 
 <div class="cols">
@@ -116,6 +121,8 @@ Our aim is to provide opportunities to learn about the world’s most urgent pro
 
 </div>
 
+See what is coming up in our [upcoming events](/events/upcoming-events), or look back at our [past events](/events/past-events).
+
 ### Talks
 
 <div class="cols">
@@ -134,7 +141,7 @@ Our aim is to provide opportunities to learn about the world’s most urgent pro
 
 </div>
 
-Feel free to join one or more of our social channels so that you can stay up-to-date on what’s going on in Barcelona.
+Feel free to join our [WhatsApp community](/get-involved#3-join-our-whatsapp-community), or follow us on [LinkedIn](https://www.linkedin.com/company/effective-altruism-barcelona/) and [Luma](https://luma.com/eabcn), so that you can stay up-to-date on what’s going on in Barcelona.
 
 ## We hope to see you at an event very soon!
 

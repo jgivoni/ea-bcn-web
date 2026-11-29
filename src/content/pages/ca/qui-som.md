@@ -5,6 +5,8 @@ key: "about"
 
 # L'Altruisme Eficaç és una filosofia i una comunitat global que té com a objectiu trobar les millors maneres d'ajudar l'altri i posar-les en pràctica.
 
+## Aprèn sobre l'altruisme eficaç
+
 Si ets nou al concepte d'altruisme eficaç, et recomanem que comencis per aquí:
 
 ### Vídeos
@@ -86,6 +88,9 @@ Si ets nou al concepte d'altruisme eficaç, et recomanem que comencis per aquí:
 
 El nostre objectiu és oferir oportunitats per conèixer els problemes més urgents del món i donar suport a les persones que vulguin treballar per resoldre'ls des de Barcelona. Organitzem xerrades, grups de discussió, coworking, trobades socials i molt més.
 
+Actualment, EA Barcelona funciona íntegrament amb [voluntaris](/ca/voluntaris), amb la [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre) al capdavant. Si vols donar un cop de mà, [descobreix com participar](/ca/participa).
+
+Els esdeveniments canvien de mes en mes. Entre els més recents hi ha xerrades i presentacions de llibres, un curs introductori, clubs de lectura, sessions de coworking i vetllades socials, a més de xerrades sobre temes com les proteïnes alternatives i la seguretat de la IA.
 ### Activitats
 
 <div class="cols">
@@ -116,6 +121,8 @@ El nostre objectiu és oferir oportunitats per conèixer els problemes més urge
 
 </div>
 
+Consulta els [propers esdeveniments](/ca/esdeveniments/propers-esdeveniments) o fes una ullada als [esdeveniments passats](/ca/esdeveniments/esdeveniments-passats).
+
 ### Xerrades
 
 <div class="cols">
@@ -134,7 +141,7 @@ El nostre objectiu és oferir oportunitats per conèixer els problemes més urge
 
 </div>
 
-No dubtis a unir-te a algun dels nostres canals socials per estar al dia del que passa a Barcelona.
+No dubtis a unir-te a la nostra [comunitat de WhatsApp](/ca/participa#3-uneix-te-a-la-nostra-comunitat-de-whatsapp), o a seguir-nos a [LinkedIn](https://www.linkedin.com/company/effective-altruism-barcelona/) i [Luma](https://luma.com/eabcn), per estar al dia del que passa a Barcelona.
 
 ## Esperem veure't en un esdeveniment molt aviat!
 

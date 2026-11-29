@@ -13,12 +13,14 @@ cards:
     href: "/ca/actua"
     image: "action"
   - title: "Uneix-te a la nostra comunitat"
-    text: "Vine a un esdeveniment a Barcelona o llegeix més sobre les nostres últimes activitats."
-    href: "/ca/esdeveniments/propers-esdeveniments"
+    text: "Coneix-nos en un esdeveniment a Barcelona, o descobreix com participar"
+    href: "/ca/participa"
     image: "community"
 cta:
-  label: "Més informació"
-  href: "/ca/qui-som"
+  label: "Consulta els propers esdeveniments"
+  href: "/ca/esdeveniments/propers-esdeveniments"
 ---
 
 Ens importa resoldre els **problemes més urgents del món**. Ja sigui la pobresa extrema, la ramaderia industrial o la intel·ligència artificial desalineada, ens apassiona **aprendre, actuar de manera efectiva i créixer junts durant el procés**.
+
+Som la comunitat d'altruisme eficaç de Barcelona, gestionada íntegrament per [voluntaris](/ca/voluntaris).

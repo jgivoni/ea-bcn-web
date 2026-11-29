@@ -41,4 +41,4 @@ Creemos que puedes tener el mayor impacto si aprovechas al máximo tu carrera, t
 
 </div>
 
-<a class="button" href="/es/contacto">Quiero involucrarme</a>
+<a class="button" href="/es/participa">Quiero involucrarme</a>
