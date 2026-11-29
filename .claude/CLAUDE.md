@@ -17,6 +17,13 @@ The catalogue is the `/design-system` page (`src/pages/design-system.astro`). Ke
 
 - `pnpm import-crawl -- --force` overwrites hand edits in the Markdown. Do not run it without a reason.
 
+## Deploy
+
+- The site runs on Cloudflare Pages (project `ea-bcn-web`, preview address `ea-bcn-web.pages.dev`). Cloudflare builds and publishes it from the GitHub repository `jgivoni/ea-bcn-web`. A push to `main` deploys automatically. The settings are in the Cloudflare dashboard, not in this repository.
+- Before a push, run `pnpm check` and `pnpm build`. Do not push unless the user asks. The free plan allows about 500 builds a month (from third-party sources, not verified), so do not push many small commits.
+- `eabarcelona.org` (without `www`) is the canonical address. Cloudflare Redirect Rules (not in this repository) send `www.`, `ca.` and `es.` to it and keep the paths. `public/_redirects` holds the redirects of the site itself, in Cloudflare format.
+- The user's notes vault has the domain, DNS and migration notes: `Jakob Givoni/ea-website/` (`HOSTING.md`, `dns-move-to-cloudflare.md`, `issues/`). They are not in this repository on purpose. Read them before you change hosting, DNS or redirects.
+
 ## Luma events
 
 Past one-off events come from the Luma calendar (luma.com/eabcn) as one page per event. The site never contacts Luma when it builds. The sync runs only on request.
