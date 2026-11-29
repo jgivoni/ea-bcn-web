@@ -21,6 +21,9 @@ importers:
       '@astrojs/check':
         specifier: ^0.9.12
         version: 0.9.12(@emnapi/runtime@1.11.3)(prettier@3.9.10)(typescript@5.9.3)
+      '@astrojs/markdown-satteri':
+        specifier: 0.4.6
+        version: 0.4.6
       cheerio:
         specifier: ^1.2.0
         version: 1.2.0
