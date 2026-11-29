@@ -10,7 +10,8 @@ import Prose from '../components/Prose.astro';
 import RecapNav from '../components/RecapNav.astro';
 import Section from '../components/Section.astro';
 import Base from '../layouts/Base.astro';
-import { childrenOf, loadPages, parentOf } from '../lib/pages';
+import { listItemsOf } from '../lib/lists';
+import { loadPages, parentOf } from '../lib/pages';
 import { photo } from '../lib/photos';
 
 export async function getStaticPaths() {
@@ -25,7 +26,7 @@ const { page } = Astro.props;
 const { Content } = await render(page.entry);
 const { layout, headline, cards = [], cta } = page.entry.data;
 const pages = await loadPages();
-const children = layout === 'index' ? childrenOf(pages, page) : [];
+const items = layout === 'index' ? await listItemsOf(pages, page) : [];
 const isRecap = parentOf(pages, page)?.entry.data.layout === 'index';
 ---
 
@@ -55,7 +56,7 @@ const isRecap = parentOf(pages, page)?.entry.data.layout === 'index';
         </Prose>
       )
     }
-    {layout === 'index' && <PageList items={children} />}
+    {layout === 'index' && <PageList items={items} lang={page.lang} />}
     {isRecap && <RecapNav page={page} />}
   </Section>
 </Base>

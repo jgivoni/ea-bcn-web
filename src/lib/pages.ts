@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { slugDate } from './slug-date.mjs';
 
 export const LANGS = ['en', 'ca', 'es'] as const;
 export type Lang = (typeof LANGS)[number];
@@ -51,44 +52,28 @@ export function alternatesFor(pages: Page[], page: Page): Partial<Record<Lang, s
   return result;
 }
 
-const MONTHS: Record<string, number> = {};
-const MONTH_NAMES = [
-  ['jan', 'january', 'gener', 'enero'],
-  ['feb', 'february', 'febrer', 'febrero'],
-  ['mar', 'march', 'març', 'marzo'],
-  ['apr', 'april', 'abril'],
-  ['may', 'maig', 'mayo'],
-  ['jun', 'june', 'juny', 'junio'],
-  ['jul', 'july', 'juliol', 'julio'],
-  ['aug', 'august', 'agost', 'agosto'],
-  ['sep', 'september', 'setembre', 'septiembre'],
-  ['oct', 'october', 'octubre'],
-  ['nov', 'november', 'novembre', 'noviembre'],
-  ['dec', 'december', 'desembre', 'diciembre'],
-];
-MONTH_NAMES.forEach((names, index) => names.forEach((name) => (MONTHS[name] = index + 1)));
-
-// Sort key from a slug such as "jan-jun-2024" (2024-06) or "events-2025" (2025, end of year).
-// The last month in the slug counts, so a range sorts by the month it ends.
-export function slugDate(path: string): number {
-  const tokens = (path.split('/').pop() ?? '').toLowerCase().split('-');
-  const year = Number(tokens.find((token) => /^\d{4}$/.test(token)) ?? 0);
-  const months = tokens.map((token) => MONTHS[token]).filter(Boolean);
-  return year * 100 + (months.length ? months[months.length - 1] : 12);
+// Sort key of a page, newest highest: the day of an event page (its `date`), or the end of the month of a recap.
+export function sortKey(page: Page): number {
+  const date = page.entry.data.date;
+  return date ? Number(date.replaceAll('-', '')) : slugDate(page.path) * 100 + 31;
 }
 
-const parentPath = (path: string) => path.split('/').slice(0, -1).join('/');
-
+// The nearest page above this one in the folder tree. A folder level without a page is skipped.
 export function parentOf(pages: Page[], page: Page): Page | undefined {
-  const path = parentPath(page.path);
-  return path ? pages.find((other) => other.lang === page.lang && other.path === path) : undefined;
+  const segments = page.path.split('/').slice(0, -1);
+  for (; segments.length; segments.pop()) {
+    const path = segments.join('/');
+    const parent = pages.find((other) => other.lang === page.lang && other.path === path);
+    if (parent) return parent;
+  }
+  return undefined;
 }
 
 // Direct children of a page, newest first.
 export function childrenOf(pages: Page[], page: Page): Page[] {
   return pages
-    .filter((other) => other.lang === page.lang && parentPath(other.path) === page.path)
-    .sort((a, b) => slugDate(b.path) - slugDate(a.path));
+    .filter((other) => parentOf(pages, other)?.path === page.path && other.lang === page.lang)
+    .sort((a, b) => sortKey(b) - sortKey(a));
 }
 
 const isIndex = (page: Page | undefined) => page?.entry.data.layout === 'index';
@@ -104,7 +89,7 @@ export function recapSeries(pages: Page[], page: Page): Page[] {
   for (let up = parentOf(pages, root); isIndex(up); up = parentOf(pages, up!)) root = up!;
   return pages
     .filter((other) => other.lang === page.lang && other.path.startsWith(`${root.path}/`) && !isIndex(other))
-    .sort((a, b) => slugDate(b.path) - slugDate(a.path));
+    .sort((a, b) => sortKey(b) - sortKey(a));
 }
 
 // The URL of the page in another language. A page without a translation falls back to the nearest

@@ -6,4 +6,4 @@ layout: "index"
 
 # Past events
 
-Here you can find recaps of all our events.
+A look back at some of the talks, socials, workshops and other events we have organized in Barcelona. Pick one to see more.

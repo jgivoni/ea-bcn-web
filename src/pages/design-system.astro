@@ -9,12 +9,13 @@ import Prose from '../components/Prose.astro';
 import RecapNav from '../components/RecapNav.astro';
 import Section from '../components/Section.astro';
 import Base from '../layouts/Base.astro';
-import { childrenOf, loadPages } from '../lib/pages';
+import { listItemsOf } from '../lib/lists';
+import { loadPages } from '../lib/pages';
 import { photo } from '../lib/photos';
 
 const pages = await loadPages();
-const recaps2025 = pages.find((p) => p.lang === 'en' && p.path === 'events/past-events/events-2025');
-const recaps = recaps2025 ? childrenOf(pages, recaps2025).slice(0, 3) : [];
+const pastEvents = pages.find((p) => p.lang === 'en' && p.path === 'events/past-events');
+const recaps = pastEvents ? (await listItemsOf(pages, pastEvents)).slice(0, 8) : [];
 const sampleRecap = pages.find((p) => p.lang === 'en' && p.path === 'events/past-events/events-2025/june-2025');
 
 const colors = [
@@ -237,14 +238,25 @@ const spaces = ['--space-1', '--space-2', '--space-3', '--space-4', '--space-5',
       <h4>Small heading (h4)</h4>
       <p>Long words and addresses wrap: https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/</p>
 
+      <h3>Quotation (&gt; in Markdown)</h3>
+      <p>Used for the announcement text on an event page:</p>
+      <blockquote>
+        <p><strong>Deep dive into a big question</strong></p>
+        <p>The text of the announcement, word for word, in a tinted box with an accent bar.</p>
+      </blockquote>
+
       <h2>Recap list</h2>
-      <p>Component <code>PageList</code>: index pages list their child pages, newest first, with the first photo of each.</p>
+      <p>
+        Component <code>PageList</code>: index pages list their child pages, newest first, with the first photo and the heading of
+        each. A recap shows its month above the heading. An event page (it has a <code>date</code>) shows its day. Cards sit three
+        per row on wide screens. It shows 6 cards (two full rows), and a "Load more" button reveals 6 more. Without JavaScript all cards show.
+      </p>
     </Prose>
-    <PageList items={recaps} />
+    <PageList items={recaps} lang="en" />
 
     <Prose>
       <h2>Recap navigation</h2>
-      <p>Component <code>RecapNav</code>, at the end of every recap: older, up to the year, newer.</p>
+      <p>Component <code>RecapNav</code>, at the end of every recap: older, up to the list of past events, newer.</p>
     </Prose>
     {sampleRecap && <RecapNav page={sampleRecap} />}
 

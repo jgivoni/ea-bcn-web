@@ -6,4 +6,4 @@ layout: "index"
 
 # Eventos pasados
 
-Aquí podrás encontrar resúmenes de todos nuestros eventos.
+Una mirada atrás a algunas de las charlas, encuentros sociales, talleres y otros eventos que hemos organizado en Barcelona. Elige uno para ver más.

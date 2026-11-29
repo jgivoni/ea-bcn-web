@@ -5,6 +5,8 @@
 .button {
   display: inline-block;
   max-width: 100%;
+  font-family: inherit;
+  font-size: inherit;
   padding: var(--space-3) var(--space-6);
   border: 2px solid var(--color-primary);
   border-radius: var(--radius-sm);
@@ -14,6 +16,7 @@
   line-height: var(--leading-tight);
   text-align: center;
   text-decoration: none;
+  cursor: pointer;
   transition:
     background-color 0.15s,
     border-color 0.15s,

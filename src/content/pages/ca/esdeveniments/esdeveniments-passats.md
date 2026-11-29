@@ -6,4 +6,4 @@ layout: "index"
 
 # Esdeveniments passats
 
-Aquí pots trobar resums de tots els nostres esdeveniments.
+Una mirada enrere a algunes de les xerrades, trobades socials, tallers i altres esdeveniments que hem organitzat a Barcelona. Tria'n un per veure'n més.

@@ -12,6 +12,7 @@ type Strings = {
   newer: string;
   older: string;
   recaps: string;
+  loadMore: string;
   menu: string;
   mainNav: string;
   language: string;
@@ -35,6 +36,7 @@ export const UI: Record<Lang, Strings> = {
     newer: 'Newer',
     older: 'Older',
     recaps: 'Recap navigation',
+    loadMore: 'Load more',
     menu: 'Menu',
     mainNav: 'Main',
     language: 'Language',
@@ -56,6 +58,7 @@ export const UI: Record<Lang, Strings> = {
     newer: 'Més recent',
     older: 'Anterior',
     recaps: 'Navegació de resums',
+    loadMore: 'Carrega’n més',
     menu: 'Menú',
     mainNav: 'Principal',
     language: 'Idioma',
@@ -77,6 +80,7 @@ export const UI: Record<Lang, Strings> = {
     newer: 'Más reciente',
     older: 'Anterior',
     recaps: 'Navegación de resúmenes',
+    loadMore: 'Cargar más',
     menu: 'Menú',
     mainNav: 'Principal',
     language: 'Idioma',

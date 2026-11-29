@@ -1,20 +1,66 @@
 ---
-// A list of pages as cards, composed from CardGrid and Card.
-import { headingOf, loadPages, thumbnailOf, type Page } from '../lib/pages';
+// A list of cards, composed from CardGrid and Card.
+// Three cards per row on wide screens. The first `batch` cards show (two full rows),
+// and a "Load more" button reveals the next batch. Keep `batch` a multiple of 3.
+// Without JavaScript the button stays hidden and all cards show.
+import type { ListItem } from '../lib/lists';
+import type { Lang } from '../lib/pages';
+import { UI } from '../lib/ui';
 import Card from './Card.astro';
 import CardGrid from './CardGrid.astro';
 
 interface Props {
-  items: Page[];
+  items: ListItem[];
+  lang: Lang;
+  batch?: number;
 }
 
-const { items } = Astro.props;
-const pages = await loadPages();
+const { items, lang, batch = 6 } = Astro.props;
 ---
 
 <!-- The listed pages are indexed on their own, so the list is left out of search. -->
-<div data-pagefind-ignore="all">
-  <CardGrid columns="auto">
-    {items.map((item) => <Card title={headingOf(item)} href={item.url} image={thumbnailOf(pages, item)} />)}
+<div data-pagefind-ignore="all" data-page-list data-batch={batch}>
+  <CardGrid columns={3}>
+    {items.map((item) => <Card title={item.title} label={item.label} href={item.href} image={item.image} />)}
   </CardGrid>
+  {
+    items.length > batch && (
+      <div class="load-more" hidden>
+        <button type="button" class="button secondary">
+          {UI[lang].loadMore}
+        </button>
+      </div>
+    )
+  }
 </div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-page-list]').forEach((list) => {
+    const batch = Number(list.dataset.batch);
+    const cards = Array.from(list.querySelectorAll<HTMLElement>('.card'));
+    const row = list.querySelector<HTMLElement>('.load-more');
+    const button = row?.querySelector('button');
+    if (!row || !button) return;
+
+    let shown = batch;
+    const update = () => {
+      cards.forEach((card, index) => (card.hidden = index >= shown));
+      row.hidden = shown >= cards.length;
+    };
+
+    button.addEventListener('click', () => {
+      const firstNew = cards[shown];
+      shown += batch;
+      update();
+      firstNew?.querySelector('a')?.focus();
+    });
+    update();
+  });
+</script>
+
+<style>
+  .load-more {
+    margin-top: var(--space-6);
+    text-align: center;
+  }
+</style>

@@ -9,9 +9,11 @@ interface Props {
   href: string;
   /** A photo from src/assets (optimised) or a path under public/. */
   image?: ImageMetadata | string;
+  /** A short line above the title, such as a month and year. */
+  label?: string;
 }
 
-const { title, href, image } = Astro.props;
+const { title, href, image, label } = Astro.props;
 const hasText = Astro.slots.has('default');
 ---
 
@@ -26,6 +28,7 @@ const hasText = Astro.slots.has('default');
     )
   }
   <div class="card-body">
+    {label && <p class="card-label">{label}</p>}
     <h3 class="card-title"><a class="card-link" href={href}>{title}</a></h3>
     {hasText && <p class="card-text"><slot /></p>}
   </div>
@@ -45,6 +48,11 @@ const hasText = Astro.slots.has('default');
       transform 0.2s;
   }
 
+  /* A card that a list has not revealed yet (PageList). */
+  .card[hidden] {
+    display: none;
+  }
+
   .card:hover {
     box-shadow: var(--shadow-card-hover);
     transform: translateY(-2px);
@@ -60,6 +68,12 @@ const hasText = Astro.slots.has('default');
 
   .card-body {
     padding: var(--space-4) var(--space-5) var(--space-5);
+  }
+
+  .card-label {
+    margin: 0 0 var(--space-1);
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
   }
 
   .card-title {
