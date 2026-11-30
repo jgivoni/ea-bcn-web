@@ -7,7 +7,8 @@ key: "volunteers"
 
 EA Barcelona is currently run entirely by volunteers.
 
-- [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre), lead organiser
-- [Anthony Lara](https://forum.effectivealtruism.org/users/anthonyl), organiser
+- [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home), lead organiser
+- [Anthony Lara](https://www.linkedin.com/in/anthonylarap/), organiser
+- [Pablo Rosado](https://pablorosado.com/), organiser
 
 Would you like to join them? Read [how to get involved](/get-involved).

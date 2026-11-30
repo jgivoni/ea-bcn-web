@@ -88,7 +88,7 @@ If you’re new to the concept of Effective Altruism, we recommend that you star
 
 Our aim is to provide opportunities to learn about the world’s most urgent problems, and support for people who wish to work on solving them from Barcelona. We organise talks, discussion groups, coworking, social meetups and more.
 
-EA Barcelona is currently run entirely by [volunteers](/volunteers), led by [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre). If you would like to lend a hand, [find out how to get involved](/get-involved).
+EA Barcelona is currently run entirely by [volunteers](/volunteers), led by [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home). If you would like to lend a hand, [find out how to get involved](/get-involved).
 
 Our events change from month to month. Recent ones include talks and book launches, an introductory fellowship, book clubs, coworking sessions and social evenings, as well as talks on topics such as alternative proteins and AI safety.
 ### Activities

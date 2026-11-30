@@ -5,7 +5,7 @@ key: "get-involved"
 
 # Want to get involved? Here's how!
 
-EA Barcelona is currently run entirely by [volunteers](/volunteers), led by [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre). Feel free to write to us directly at: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). We're happy to answer emails in English, Spanish and Catalan!
+EA Barcelona is currently run entirely by [volunteers](/volunteers), led by [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home). Feel free to write to us directly at: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). We're happy to answer emails in English, Spanish and Catalan!
 
 And if you'd like to learn more about how you can get involved with EA Barcelona, please read our onboarding guide below.
 

@@ -7,7 +7,8 @@ key: "volunteers"
 
 Actualment, EA Barcelona funciona íntegrament amb voluntaris.
 
-- La [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre), organitzadora principal
-- En [Anthony Lara](https://forum.effectivealtruism.org/users/anthonyl), organitzador
+- La [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home), organitzadora principal
+- En [Anthony Lara](https://www.linkedin.com/in/anthonylarap/), organitzador
+- En [Pablo Rosado](https://pablorosado.com/), organitzador
 
 Vols unir-te a ells? Llegeix [com pots col·laborar](/ca/participa).

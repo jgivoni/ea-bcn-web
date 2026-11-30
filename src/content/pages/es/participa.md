@@ -5,7 +5,7 @@ key: "get-involved"
 
 # ¿Quieres involucrarte? ¡Te contamos cómo!
 
-Actualmente, EA Barcelona funciona íntegramente con [voluntarios](/es/voluntarios), con [Clara Torres Latorre](https://forum.effectivealtruism.org/users/clara-torres-latorre) al frente. Anímate a escribirnos directamente en: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). ¡Estaremos encantados de responder correos electrónicos en inglés, español y catalán!
+Actualmente, EA Barcelona funciona íntegramente con [voluntarios](/es/voluntarios), con [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home) al frente. Anímate a escribirnos directamente en: [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com). ¡Estaremos encantados de responder correos electrónicos en inglés, español y catalán!
 
 Y si quieres saber más sobre cómo puedes involucrarte en EA Barcelona, lee nuestra guía de bienvenida a continuación.
 
