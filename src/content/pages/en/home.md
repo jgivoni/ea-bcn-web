@@ -17,7 +17,7 @@ cards:
     href: "/get-involved"
     image: "community"
 cta:
-  label: "See our next events"
+  label: "Check out our upcoming events"
   href: "/events/upcoming-events"
 ---
 

@@ -34,6 +34,37 @@
     font-size: var(--text-base);
   }
 
+  /* A separator (--- in Markdown) between the main parts of a page: a line with the logo icon in the centre. */
+  .prose hr {
+    --gap: 1.75rem;
+    height: 2.25rem;
+    margin: var(--space-7) 0;
+    border: 0;
+    background:
+      linear-gradient(var(--color-border), var(--color-border)) left center / calc(50% - var(--gap)) 1px no-repeat,
+      linear-gradient(var(--color-border), var(--color-border)) right center / calc(50% - var(--gap)) 1px no-repeat,
+      url('../assets/brand/logo-icon.png') center / contain no-repeat;
+  }
+
+  /* A collapsible subsection: the title (a heading) is the clickable line, closed at first. */
+  .prose details {
+    margin: 0 0 var(--space-3);
+  }
+
+  .prose summary {
+    padding: var(--space-3) 0;
+    cursor: pointer;
+  }
+
+  .prose summary h3 {
+    display: inline;
+    margin: 0;
+  }
+
+  .prose details[open] > summary {
+    padding-bottom: var(--space-1);
+  }
+
   .prose p,
   .prose ul,
   .prose ol {
@@ -51,6 +82,22 @@
     border-left: 4px solid var(--color-primary);
     border-radius: var(--radius-sm);
     background: var(--color-primary-soft);
+  }
+
+  /* A call to action (a quotation with a button): a lighter tint without the accent bar, centred, with a larger first line. */
+  .prose blockquote:has(a.button) {
+    padding: var(--space-6) var(--space-5);
+    border: 1px solid var(--color-primary-soft);
+    background: color-mix(in srgb, var(--color-primary-soft) 45%, var(--color-bg));
+    text-align: center;
+  }
+
+  .prose blockquote:has(a.button) > p:first-child {
+    font-size: var(--text-xl);
+  }
+
+  .prose blockquote:has(a.button) > p:has(> a.button:only-child) {
+    margin-top: var(--space-4);
   }
 
   .prose blockquote > :first-child {
@@ -142,6 +189,45 @@
 
   .prose .col > :last-child {
     margin-bottom: 0;
+  }
+
+  /* A quotation under a video or a photo in a column is its caption: smaller than the body text. */
+  .prose .col iframe + blockquote,
+  .prose .col p:has(> img) + blockquote {
+    margin-top: var(--space-3);
+    font-size: var(--text-xs);
+  }
+
+  /* Captioned columns (a video or a book cover with its caption) are equally tall, and the caption boxes fill the height. */
+  .prose .cols:has(> .col > blockquote) {
+    align-items: stretch;
+  }
+
+  .prose .col:has(> blockquote) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .prose .col:has(> blockquote) > blockquote {
+    flex: 1;
+  }
+
+  /* A captioned photo (a book cover) sits centred in a box of one size, so every cover in a row lines up. */
+  .prose .col:has(> blockquote) > p:has(> img) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-alt);
+  }
+
+  .prose .col:has(> blockquote) img {
+    width: auto;
+    max-width: 100%;
+    height: 16rem;
+    object-fit: contain;
   }
 
   /* A photo next to text keeps its own shape, so nothing is cut off. */

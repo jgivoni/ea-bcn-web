@@ -55,7 +55,7 @@ const spaces = ['--space-1', '--space-2', '--space-3', '--space-4', '--space-5',
       <ul>
         <li>Every page is composed only of these components. A page or layout has no styles of its own.</li>
         <li>A component looks and works the same on every page and in every language.</li>
-        <li>Page content (Markdown) uses only: column rows (<code>cols</code>, <code>col</code>, <code>col center</code>), buttons (<code>button</code>) and embeds (<code>iframe</code>).</li>
+        <li>Page content (Markdown) uses only: column rows (<code>cols</code>, <code>col</code>, <code>col center</code>), buttons (<code>button</code>), embeds (<code>iframe</code>) and collapsible subsections (<code>details</code>).</li>
         <li>A style that a component and Markdown share is defined once, in <code>src/styles/components.css</code>.</li>
         <li>An exception is decided on purpose and listed below.</li>
       </ul>
@@ -243,6 +243,43 @@ const spaces = ['--space-1', '--space-2', '--space-3', '--space-4', '--space-5',
       <blockquote>
         <p><strong>Deep dive into a big question</strong></p>
         <p>The text of the announcement, word for word, in a tinted box with an accent bar.</p>
+      </blockquote>
+
+      <h3>Collapsible subsection (details in Markdown)</h3>
+      <p>Used for the subsections of the "Effective altruism" part of the About page. The heading is the clickable line. It is closed at first.</p>
+      <details>
+        <summary><h3>Subsection title</h3></summary>
+        <p>The content of the subsection.</p>
+      </details>
+
+      <h3>Captioned video or cover (a quotation under it, in a column)</h3>
+      <p>A quotation under a video or a book cover is its caption, in smaller text. Columns in a row with captions are equally tall. A cover sits centred in a tinted box of one size.</p>
+      <div class="cols">
+        <div class="col" style="--start: 1; --span: 4">
+          <p><img src="/images/4f8ea5fb8dee.jpg" alt="Cover of Doing Good Better by William MacAskill" /></p>
+          <blockquote>
+            <p><strong>Book title</strong>, Author (2015)</p>
+            <p>A short description of the book.</p>
+          </blockquote>
+        </div>
+        <div class="col" style="--start: 5; --span: 4">
+          <p><img src="/images/d1f933570f35.jpg" alt="Cover of The Life You Can Save by Peter Singer" /></p>
+          <blockquote>
+            <p><strong>Another title</strong>, Author (2009)</p>
+            <p>A longer description of the book that takes more lines. The boxes stay equally tall.</p>
+          </blockquote>
+        </div>
+      </div>
+
+      <h3>Separator line (--- in Markdown)</h3>
+      <p>A line with the logo icon in the centre. It separates the main parts of a page, such as the two parts of the About page.</p>
+      <hr />
+
+      <h3>Call to action (a quotation with a button in Markdown)</h3>
+      <p>Closes a page with an invitation: a quotation that contains a bold line and a button. It is centred, and the first line is larger.</p>
+      <blockquote>
+        <p><strong>We hope to see you at an event very soon!</strong></p>
+        <p><a class="button" href="/events/upcoming-events">Check out our upcoming events</a></p>
       </blockquote>
 
       <h2>Recap list</h2>

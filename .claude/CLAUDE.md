@@ -8,7 +8,7 @@ The catalogue is the `/design-system` page (`src/pages/design-system.astro`). Ke
 
 - Compose every page only from the components in `src/components/`. A page or layout has no styles of its own.
 - A component looks and works the same on every page and in every language. Do not make a variant for one page.
-- Page content (Markdown) uses only these HTML patterns: column rows (`<div class="cols">`, `<div class="col">`, `col center`, with `--start` and `--span`), buttons (`<a class="button">`) and embeds (`<iframe>`).
+- Page content (Markdown) uses only these HTML patterns: column rows (`<div class="cols">`, `<div class="col">`, `col center`, with `--start` and `--span`), buttons (`<a class="button">`), embeds (`<iframe>`) and collapsible subsections (`<details><summary><h3>Title</h3></summary> … </details>`).
 - A style that a component and Markdown share is defined once, in `src/styles/components.css`.
 - All colours, sizes and spaces come from `src/styles/tokens.css`.
 - An exception must be a deliberate decision. List it under "Deliberate exceptions" on the design system page.
