@@ -162,7 +162,7 @@ Més llibres: [https://impactbooks.store/](https://impactbooks.store/)
 
 El nostre objectiu és oferir oportunitats per conèixer els problemes més urgents del món i donar suport a les persones que vulguin treballar per resoldre'ls des de Barcelona. Organitzem xerrades, grups de discussió, coworking, trobades socials i molt més.
 
-Actualment, EA Barcelona funciona íntegrament amb [voluntaris](/ca/voluntaris), amb la [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home) al capdavant. Si vols donar un cop de mà, [descobreix com participar](/ca/participa).
+Actualment, EA Barcelona funciona íntegrament amb [voluntaris](/ca/voluntaris), amb la [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home) al capdavant. Si vols donar un cop de mà, [descobreix com participar](/ca/participa). Per saber com hem arribat fins aquí, llegeix la nostra [història](/ca/historia).
 
 </div>
 

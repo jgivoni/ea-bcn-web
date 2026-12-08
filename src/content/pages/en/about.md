@@ -162,7 +162,7 @@ More books: [https://impactbooks.store/](https://impactbooks.store/)
 
 Our aim is to provide opportunities to learn about the world’s most urgent problems, and support for people who wish to work on solving them from Barcelona. We organise talks, discussion groups, coworking, social meetups and more.
 
-EA Barcelona is currently run entirely by [volunteers](/volunteers), led by [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home). If you would like to lend a hand, [find out how to get involved](/get-involved).
+EA Barcelona is currently run entirely by [volunteers](/volunteers), led by [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home). If you would like to lend a hand, [find out how to get involved](/get-involved). To see how we got here, read our [history](/history).
 
 </div>
 

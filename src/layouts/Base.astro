@@ -1,4 +1,5 @@
 ---
+import { render } from 'astro:content';
 import Hero from '../components/Hero.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -37,12 +38,30 @@ const title = isHome ? `${ui.siteName} — ${pageTitle}` : `${pageTitle} | ${ui.
 const absolute = (url: string) => site + (url === '/' ? '/' : url);
 const canonical = page ? absolute(page.url) : undefined;
 
-const navKeys = ['about', 'upcoming-events', 'past-events', 'take-action', 'get-involved'];
 const isCurrent = (url: string) => !!page && (page.url === url || page.url.startsWith(`${url}/`));
-const nav = navKeys
-  .map((key) => findByKey(pages, lang, key))
-  .filter((item): item is Page => Boolean(item))
-  .map((item) => ({ label: item.entry.data.title, href: item.url, current: isCurrent(item.url) }));
+type Link = { label: string; href: string; current: boolean };
+const linkTo = (key: string, label?: string): Link | undefined => {
+  const target = findByKey(pages, lang, key);
+  return target && { label: label ?? target.entry.data.title, href: target.url, current: isCurrent(target.url) };
+};
+const present = (links: (Link | undefined)[]) => links.filter((link): link is Link => Boolean(link));
+
+// The two parts of the About page get their own menu entries. Their anchors come from the headings, so they follow the text.
+const aboutPage = findByKey(pages, lang, 'about');
+const aboutHeadings = aboutPage ? (await render(aboutPage.entry)).headings.filter((heading) => heading.depth === 2) : [];
+const aboutPart = (index: number, label: string): Link | undefined =>
+  aboutPage && aboutHeadings[index]
+    ? { label, href: `${aboutPage.url}#${aboutHeadings[index].slug}`, current: false }
+    : undefined;
+
+// The menu in the header: groups with sub-menus. Pages that are not in a group are in the menu behind the menu button.
+// A click on the name of a group goes to its first page.
+const navGroups = [
+  { label: ui.navAbout, href: aboutPage?.url, items: present([aboutPart(0, ui.navWhatIsEa), aboutPart(1, ui.navLocal)]) },
+  { label: ui.navEvents, href: findByKey(pages, lang, 'upcoming-events')?.url, items: present([linkTo('upcoming-events'), linkTo('past-events')]) },
+  { label: ui.navGetInvolved, href: findByKey(pages, lang, 'get-involved')?.url, items: present([linkTo('get-involved', ui.navWantToGetInvolved), linkTo('take-action')]) },
+].map((group) => ({ ...group, href: group.href ?? '#', current: group.items.some((item) => item.current) }));
+const navMore = present([linkTo('volunteers'), linkTo('history')]);
 
 const switcher = LANGS.map((other) => ({
   lang: other,
@@ -86,7 +105,7 @@ const switcher = LANGS.map((other) => ({
   </head>
   <body>
     <a class="skip" href="#content">{ui.skip}</a>
-    <SiteHeader lang={lang} homeHref={urlFor(lang, HOME_SLUGS[lang])} nav={nav} switcher={switcher} />
+    <SiteHeader lang={lang} homeHref={urlFor(lang, HOME_SLUGS[lang])} groups={navGroups} more={navMore} switcher={switcher} />
     <!-- Only content pages are in the search index (data-pagefind-body). -->
     <main id="content" data-pagefind-body={page ? '' : undefined}>
       <Hero image={photo('hero')} alt="Park Güell, Barcelona" />

@@ -300,10 +300,27 @@ const spaces = ['--space-1', '--space-2', '--space-3', '--space-4', '--space-5',
     <Prose>
       <h2>Header, banner and footer</h2>
       <p>
-        <code>SiteHeader</code> (logo, menu, language switcher, search and theme buttons), <code>Hero</code> (the Park Güell banner,
-        which scrolls at half speed) and <code>SiteFooter</code> (contact and social icons) frame every page, including this one.
-        Below 1200px the menu folds into the menu button and drops down on the right.
+        <code>SiteHeader</code> (logo, menu, menu button), <code>Hero</code> (the Park Güell banner, which scrolls at half
+        speed) and <code>SiteFooter</code> (contact and social icons) frame every page, including this one.
       </p>
+      <h3>Header menu</h3>
+      <ul>
+        <li>
+          From 768px, the header shows the groups About, Events and Get involved, and More. A sub-menu opens on hover or keyboard
+          focus. A click on a group name opens the first page of the group. More has no page, so a click opens its sub-menu.
+        </li>
+        <li>On a touch screen, the first tap on a group opens its sub-menu and the second tap opens its page.</li>
+        <li>
+          From 768px, the menu button is a settings icon. It holds the language switcher and the search and theme buttons.
+        </li>
+        <li>
+          Below 768px, the menu button is a hamburger. Its menu lists every group as a title with a dot, with the pages of the
+          group under it, and then the settings.
+        </li>
+        <li>
+          The groups and their pages are set in <code>src/layouts/Base.astro</code>. A page that is in no group goes under More.
+        </li>
+      </ul>
       <p>
         <code>ToolButton</code> is the square icon button that <code>Search</code> and <code>ThemeToggle</code> share. Search
         (Pagefind) finds pages in the current language; it works on the built site, not in <code>astro dev</code>.

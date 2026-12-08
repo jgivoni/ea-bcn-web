@@ -15,6 +15,13 @@ type Strings = {
   loadMore: string;
   menu: string;
   mainNav: string;
+  navAbout: string;
+  navEvents: string;
+  navGetInvolved: string;
+  navWhatIsEa: string;
+  navLocal: string;
+  navWantToGetInvolved: string;
+  more: string;
   language: string;
   notFoundTitle: string;
   notFoundText: string;
@@ -39,6 +46,13 @@ export const UI: Record<Lang, Strings> = {
     loadMore: 'Load more',
     menu: 'Menu',
     mainNav: 'Main',
+    navAbout: 'About',
+    navEvents: 'Events',
+    navGetInvolved: 'Get involved',
+    navWhatIsEa: 'What is EA?',
+    navLocal: 'EA Barcelona',
+    navWantToGetInvolved: 'Want to get involved?',
+    more: 'More',
     language: 'Language',
     notFoundTitle: 'Page not found',
     notFoundText: 'This page does not exist or has moved.',
@@ -61,6 +75,13 @@ export const UI: Record<Lang, Strings> = {
     loadMore: 'Carrega’n més',
     menu: 'Menú',
     mainNav: 'Principal',
+    navAbout: 'Qui som',
+    navEvents: 'Esdeveniments',
+    navGetInvolved: 'Participa',
+    navWhatIsEa: 'Què és l’altruisme eficaç?',
+    navLocal: 'EA Barcelona',
+    navWantToGetInvolved: 'Vols participar?',
+    more: 'Més',
     language: 'Idioma',
     notFoundTitle: 'Pàgina no trobada',
     notFoundText: 'Aquesta pàgina no existeix o s’ha mogut.',
@@ -83,6 +104,13 @@ export const UI: Record<Lang, Strings> = {
     loadMore: 'Cargar más',
     menu: 'Menú',
     mainNav: 'Principal',
+    navAbout: 'Sobre nosotros',
+    navEvents: 'Eventos',
+    navGetInvolved: 'Participa',
+    navWhatIsEa: '¿Qué es el altruismo eficaz?',
+    navLocal: 'EA Barcelona',
+    navWantToGetInvolved: '¿Quieres participar?',
+    more: 'Más',
     language: 'Idioma',
     notFoundTitle: 'Página no encontrada',
     notFoundText: 'Esta página no existe o se ha movido.',
