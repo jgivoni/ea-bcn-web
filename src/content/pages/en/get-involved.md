@@ -79,6 +79,12 @@ If you’re not ready to join our WhatsApp community, you can also stay informed
 - [LinkedIn](https://www.linkedin.com/company/effective-altruism-barcelona/)
 - [Luma calendar](https://lu.ma/calendar/cal-9tdD2nUvxmygpXa)
 
+#### 6. Find other EA people in your area
+
+The EA Forum has a map of EA groups and individual members. Search near where you live to find people with similar interests.
+
+<a class="button" href="https://forum.effectivealtruism.org/groups#individuals">Find other EA people in your area</a>
+
 ### What’s next?
 
 Regardless of how actively you wish to participate, as part of EA Barcelona you’ll have the opportunity to:

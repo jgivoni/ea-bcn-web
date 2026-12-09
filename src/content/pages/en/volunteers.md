@@ -5,10 +5,17 @@ key: "volunteers"
 
 # The volunteers behind EA Barcelona
 
-EA Barcelona is currently run entirely by volunteers.
+EA Barcelona is currently run entirely by volunteers. It wasn’t always so: read [our history](/history) to see how the group grew.
 
 - [Clara Torres Latorre](https://sites.google.com/view/clara-torres-latorre/home), lead organiser
 - [Anthony Lara](https://www.linkedin.com/in/anthonylarap/), organiser
 - [Pablo Rosado](https://pablorosado.com/), organiser
+- [Georgina Turner](https://www.linkedin.com/in/georginasarahturner/), lead organiser of EA Summit Barcelona
+- [Jakob Givoni](https://www.linkedin.com/in/jakob-givoni-173319/), website maintainer
+- …and many more members of the community, who host events, give talks and lend a hand
 
 Would you like to join them? Read [how to get involved](/get-involved).
+
+You can also [find other EA people in Barcelona](https://forum.effectivealtruism.org/people-directory?query=Barcelona) in the EA Forum people directory.
+
+<iframe src="https://forum.effectivealtruism.org/people-directory?query=Barcelona" title="EA Forum people directory: Barcelona" loading="lazy"></iframe>

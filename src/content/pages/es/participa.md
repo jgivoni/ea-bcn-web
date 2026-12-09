@@ -81,6 +81,12 @@ Si todavía no quieres unirte a nuestra comunidad de WhatsApp, también puedes m
 
 También puedes [suscribirte a nuestra newsletter](https://mailchi.mp/c48cc095d8e5/newsletter-sign-up-landing-page).
 
+#### 6. Encuentra a otras personas de EA en tu zona
+
+El foro de EA tiene un mapa de grupos y de miembros de EA. Busca cerca de donde vives para encontrar a personas con intereses parecidos.
+
+<a class="button" href="https://forum.effectivealtruism.org/groups#individuals">Encuentra a otras personas de EA en tu zona</a>
+
 ### ¿Y ahora qué?
 
 Independientemente de lo mucho que quieras participar, como parte de EA Barcelona tendrás la oportunidad de:
