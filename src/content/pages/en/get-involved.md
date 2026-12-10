@@ -60,7 +60,7 @@ Our events are a great way to meet other members and learn more about effective 
 - Book clubs
 - Expert talks
 
-Make sure to check out our [Luma calendar](https://lu.ma/calendar/cal-9tdD2nUvxmygpXa) for upcoming events, and please review our [Code of Conduct](https://docs.google.com/document/d/1YoJtHXtnxY2tzt5TZHpIped4RDW7oDxKE9Veb-tHb4A/edit?usp=sharing) before attending to ensure a respectful and inclusive experience for everyone.
+Make sure to check out our [Luma calendar](https://lu.ma/calendar/cal-9tdD2nUvxmygpXa) for upcoming events, and please review our [code of conduct](/code-of-conduct) before attending to ensure a respectful and inclusive experience for everyone.
 
 #### 3. Join our WhatsApp community
 

@@ -60,7 +60,7 @@ Els nostres esdeveniments són una manera fantàstica de conèixer altres membre
 - Clubs de lectura
 - Xerrades d'experts
 
-Consulta el nostre [calendari de Luma](https://lu.ma/calendar/cal-9tdD2nUvxmygpXa) per veure els propers esdeveniments, i llegeix el nostre [Codi de Conducta](https://docs.google.com/document/d/1YoJtHXtnxY2tzt5TZHpIped4RDW7oDxKE9Veb-tHb4A/edit?usp=sharing) abans de venir, per garantir una experiència respectuosa i inclusiva per a tothom.
+Consulta el nostre [calendari de Luma](https://lu.ma/calendar/cal-9tdD2nUvxmygpXa) per veure els propers esdeveniments, i llegeix el nostre [codi de conducta](/ca/codi-de-conducta) abans de venir, per garantir una experiència respectuosa i inclusiva per a tothom.
 
 #### 3. Uneix-te a la nostra comunitat de WhatsApp
 

@@ -61,7 +61,7 @@ const navGroups = [
   { label: ui.navEvents, href: findByKey(pages, lang, 'upcoming-events')?.url, items: present([linkTo('upcoming-events'), linkTo('past-events')]) },
   { label: ui.navGetInvolved, href: findByKey(pages, lang, 'get-involved')?.url, items: present([linkTo('get-involved', ui.navWantToGetInvolved), linkTo('take-action')]) },
 ].map((group) => ({ ...group, href: group.href ?? '#', current: group.items.some((item) => item.current) }));
-const navMore = present([linkTo('volunteers'), linkTo('history')]);
+const navMore = present([linkTo('volunteers'), linkTo('history'), linkTo('code-of-conduct')]);
 
 const switcher = LANGS.map((other) => ({
   lang: other,

@@ -60,7 +60,7 @@ Nuestros eventos son una forma estupenda de conocer a otros miembros y aprender 
 - Clubes de lectura
 - Charlas de expertos
 
-No te olvides de consultar nuestro [calendario de Luma](https://lu.ma/calendar/cal-9tdD2nUvxmygpXa) para ver los próximos eventos, y lee nuestro [Código de conducta](https://docs.google.com/document/d/1YoJtHXtnxY2tzt5TZHpIped4RDW7oDxKE9Veb-tHb4A/edit?usp=sharing) antes de asistir para garantizar una experiencia respetuosa e inclusiva para todos.
+No te olvides de consultar nuestro [calendario de Luma](https://lu.ma/calendar/cal-9tdD2nUvxmygpXa) para ver los próximos eventos, y lee nuestro [código de conducta](/es/codigo-de-conducta) antes de asistir para garantizar una experiencia respetuosa e inclusiva para todos.
 
 #### 3. Únete a nuestra comunidad de WhatsApp
 
