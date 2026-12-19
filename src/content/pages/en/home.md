@@ -24,3 +24,15 @@ cta:
 We care about solving the **world's most pressing problems**. Whether it's extreme poverty, factory farming or misaligned artificial intelligence, we are passionate about **learning, taking effective action, and growing together in the process**.
 
 We are the effective altruism community in Barcelona, run entirely by [volunteers](/volunteers).
+
+<div class="cols">
+<div class="col" style="--start: 3; --span: 8">
+
+> **EA Summit Barcelona · Saturday 27 February 2027**
+>
+> A one-day summit at Espai L'Idem in Poblenou for anyone curious about effective altruism. Talks, workshops and meetups on how to do the most good with your career, your donations and your time. No prior knowledge needed. Applications open on 7&nbsp;January.
+>
+> <a class="button" href="https://www.effectivealtruism.org/ea-global/events/ea-summit-barcelona-2027">Find out more and register your interest</a>
+
+</div>
+</div>

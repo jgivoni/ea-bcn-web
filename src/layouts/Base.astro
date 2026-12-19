@@ -63,6 +63,11 @@ const navGroups = [
 ].map((group) => ({ ...group, href: group.href ?? '#', current: group.items.some((item) => item.current) }));
 const navMore = present([linkTo('volunteers'), linkTo('community-spotlight'), linkTo('history'), linkTo('code-of-conduct')]);
 
+// A highlighted link in the header for one event. A build after the `until` day removes it.
+const SPOTLIGHT = { href: 'https://www.effectivealtruism.org/ea-global/events/ea-summit-barcelona-2027', until: '2027-02-28' };
+const spotlight =
+  new Date() < new Date(SPOTLIGHT.until) ? { label: ui.spotlightLabel, date: ui.spotlightDate, href: SPOTLIGHT.href } : undefined;
+
 const switcher = LANGS.map((other) => ({
   lang: other,
   href: translatedUrl(pages, page, other),
@@ -105,7 +110,7 @@ const switcher = LANGS.map((other) => ({
   </head>
   <body>
     <a class="skip" href="#content">{ui.skip}</a>
-    <SiteHeader lang={lang} homeHref={urlFor(lang, HOME_SLUGS[lang])} groups={navGroups} more={navMore} switcher={switcher} />
+    <SiteHeader lang={lang} homeHref={urlFor(lang, HOME_SLUGS[lang])} groups={navGroups} more={navMore} spotlight={spotlight} switcher={switcher} />
     <!-- Only content pages are in the search index (data-pagefind-body). -->
     <main id="content" data-pagefind-body={page ? '' : undefined}>
       <Hero image={photo('hero')} alt="Park Güell, Barcelona" />

@@ -26,16 +26,26 @@ interface Props {
   groups: NavGroup[];
   /** Pages that are not in a group. They are under "More". */
   more: NavItem[];
+  /** A highlighted link to one event, with its date. */
+  spotlight?: { label: string; date: string; href: string };
   switcher: { lang: Lang; href: string }[];
 }
 
-const { lang, homeHref, groups, more, switcher } = Astro.props;
+const { lang, homeHref, groups, more, spotlight, switcher } = Astro.props;
 const ui = UI[lang];
 ---
 
 <header class="site-header">
   <div class="bar">
     <Logo href={homeHref} />
+    {
+      spotlight && (
+        <a class="spotlight spotlight-bar" href={spotlight.href}>
+          {spotlight.label}
+          <span class="spotlight-date">&nbsp;· {spotlight.date}</span>
+        </a>
+      )
+    }
     <nav class="main-nav" aria-label={ui.mainNav}>
       <ul>
         {
@@ -91,6 +101,13 @@ const ui = UI[lang];
       </svg>
     </label>
     <div class="menu">
+      {
+        spotlight && (
+          <a class="spotlight spotlight-menu" href={spotlight.href}>
+            {spotlight.label}&nbsp;· {spotlight.date}
+          </a>
+        )
+      }
       <!-- Phones: the pages are in this menu. From tablet width they are in the header. -->
       <nav class="panel-groups" aria-label={ui.mainNav}>
         {
@@ -390,13 +407,60 @@ const ui = UI[lang];
     text-decoration: underline;
     text-decoration-thickness: 2px;
   }
+  /* The highlighted link to one event: a small filled pill, first after the logo on the right. It is in the bar when it fits (from 30rem), and at the top of the menu on narrower phones. */
+  .spotlight {
+    flex-shrink: 0;
+    padding: var(--space-1) var(--space-3);
+    border-radius: 999px;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-semibold);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .spotlight:hover {
+    background: var(--color-primary-strong);
+  }
+
+  .spotlight-bar {
+    display: none;
+    margin-left: auto;
+  }
+
+  .menu .spotlight-menu {
+    display: inline-block;
+    margin-top: var(--space-2);
+    padding: var(--space-1) var(--space-3);
+    color: var(--color-on-primary);
+  }
+
+  .menu .spotlight-menu:hover {
+    color: var(--color-on-primary);
+  }
+
+  .spotlight-date {
+    font-weight: var(--weight-regular);
+  }
+
+  @media (min-width: 30rem) {
+    .spotlight-bar {
+      display: block;
+    }
+
+    .menu .spotlight-menu {
+      display: none;
+    }
+  }
+
   /* The groups with sub-menus in the header: only when they fit. */
   .main-nav {
     display: none;
   }
 
-  /* From tablet width: every page is in the header, and the menu button holds only the settings (language, search, theme). The breakpoint leaves room for the longest (Catalan) labels. */
-  @media (min-width: 48rem) {
+  /* From tablet width: every page is in the header, and the menu button holds only the settings (language, search, theme). The breakpoint leaves room for the longest (Catalan) labels and the spotlight pill. */
+  @media (min-width: 52rem) {
     .panel-groups,
     .more {
       display: none;
@@ -424,6 +488,10 @@ const ui = UI[lang];
     .main-nav {
       display: block;
       margin-left: auto;
+    }
+
+    .spotlight-bar + .main-nav {
+      margin-left: var(--space-3);
     }
 
     .main-nav > ul {
@@ -499,6 +567,17 @@ const ui = UI[lang];
     .sub a:hover,
     .sub a[aria-current='page'] {
       color: var(--color-primary-strong);
+    }
+  }
+
+  /* Tablets: the groups and the pill only just fit, so the pill drops its date and the groups move closer together. */
+  @media (min-width: 52rem) and (max-width: 60rem) {
+    .spotlight-bar .spotlight-date {
+      display: none;
+    }
+
+    .main-nav > ul {
+      gap: var(--space-4);
     }
   }
 </style>

@@ -22,6 +22,9 @@ type Strings = {
   navLocal: string;
   navWantToGetInvolved: string;
   more: string;
+  /** The highlighted link in the header: its name and its date. */
+  spotlightLabel: string;
+  spotlightDate: string;
   language: string;
   notFoundTitle: string;
   notFoundText: string;
@@ -53,6 +56,8 @@ export const UI: Record<Lang, Strings> = {
     navLocal: 'EA Barcelona',
     navWantToGetInvolved: 'Want to get involved?',
     more: 'More',
+    spotlightLabel: 'EA Summit',
+    spotlightDate: '27 Feb',
     language: 'Language',
     notFoundTitle: 'Page not found',
     notFoundText: 'This page does not exist or has moved.',
@@ -82,6 +87,8 @@ export const UI: Record<Lang, Strings> = {
     navLocal: 'EA Barcelona',
     navWantToGetInvolved: 'Vols participar?',
     more: 'Més',
+    spotlightLabel: 'EA Summit',
+    spotlightDate: '27 feb.',
     language: 'Idioma',
     notFoundTitle: 'Pàgina no trobada',
     notFoundText: 'Aquesta pàgina no existeix o s’ha mogut.',
@@ -111,6 +118,8 @@ export const UI: Record<Lang, Strings> = {
     navLocal: 'EA Barcelona',
     navWantToGetInvolved: '¿Quieres participar?',
     more: 'Más',
+    spotlightLabel: 'EA Summit',
+    spotlightDate: '27 feb',
     language: 'Idioma',
     notFoundTitle: 'Página no encontrada',
     notFoundText: 'Esta página no existe o se ha movido.',

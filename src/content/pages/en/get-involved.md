@@ -62,6 +62,8 @@ Our events are a great way to meet other members and learn more about effective 
 
 Make sure to check out our [Luma calendar](https://lu.ma/calendar/cal-9tdD2nUvxmygpXa) for upcoming events, and please review our [code of conduct](/code-of-conduct) before attending to ensure a respectful and inclusive experience for everyone.
 
+New to effective altruism? Join us at [EA Summit Barcelona](https://www.effectivealtruism.org/ea-global/events/ea-summit-barcelona-2027) on Saturday 27 February 2027: a one-day summit with talks, workshops and meetups, made for newcomers. Applications open on 7 January.
+
 #### 3. Join our WhatsApp community
 
 If you’re interested in going a bit deeper, you’re welcome to join our WhatsApp community to stay more connected and engage with other members.
