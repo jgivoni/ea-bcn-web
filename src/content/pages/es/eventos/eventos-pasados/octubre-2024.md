@@ -37,7 +37,7 @@ Los emprendedores [Pablo Melchor](https://www.linkedin.com/in/pmelchor/) de [Ayu
 
 ### AI Safety Barcelona sigue creciendo
 
-El segundo evento organizado por el nuevo grupo de estudiantes **AI Safety Barcelona** tuvo lugar en la **Universitat Pompeu Fabra**. El investigador y doctor de Cambridge [Adrià Garriga-Alonso](https://www.linkedin.com/in/adrigarriga/) compartió su último trabajo sobre la **mitigación de los riesgos de la IA**, seguido de una sesión de preguntas y respuestas, un rato de socialización y unas pizzas. Si quieres saber más sobre AIS Barcelona y ver cómo puedes participar, puedes visitar su **nuevo sitio web** [aquí](https://www.aisafetybcn.org/).
+El segundo evento organizado por el nuevo grupo de estudiantes **AI Safety Barcelona** tuvo lugar en la **Universitat Pompeu Fabra**. El investigador y doctor de Cambridge [Adrià Garriga-Alonso](https://www.linkedin.com/in/adrigarriga/) compartió su último trabajo sobre la **mitigación de los riesgos de la IA**, seguido de una sesión de preguntas y respuestas, un rato de socialización y unas pizzas. Si quieres saber más sobre AIS Barcelona y ver cómo puedes participar, puedes visitar su **nuevo sitio web** [aquí](https://aisafetybcn.org/es).
 
 </div>
 

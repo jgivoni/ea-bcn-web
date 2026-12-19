@@ -41,7 +41,7 @@ EA Barcelona ha _arrancado marzo con fuerza_: hemos coorganizado una **conferenc
 
 ### Tristan Williams comparte sus reflexiones sobre la gobernanza de la IA 🏛
 
-[AI Safety Barcelona](https://www.aisafetybcn.org/) invitó a [Tristan Williams](https://www.linkedin.com/in/tristanwilliamsuva/) ([Center for AI Policy](https://www.centeraipolicy.org/)) a compartir sus reflexiones sobre la **intersección de la IA** con la **educación, las armas autónomas** y la **privacidad**, en el **campus Nord de la UPC**. Terminamos con un divertido quiz de Kahoot y anuncios emocionantes sobre **próximos grupos de lectura** y un **hackathon de seguridad de la IA**. ¿Te apetece participar? ¡A AIS Barcelona le encantaría saber de ti!
+[AI Safety Barcelona](https://aisafetybcn.org/es) invitó a [Tristan Williams](https://www.linkedin.com/in/tristanwilliamsuva/) ([Center for AI Policy](https://www.centeraipolicy.org/)) a compartir sus reflexiones sobre la **intersección de la IA** con la **educación, las armas autónomas** y la **privacidad**, en el **campus Nord de la UPC**. Terminamos con un divertido quiz de Kahoot y anuncios emocionantes sobre **próximos grupos de lectura** y un **hackathon de seguridad de la IA**. ¿Te apetece participar? ¡A AIS Barcelona le encantaría saber de ti!
 
 </div>
 

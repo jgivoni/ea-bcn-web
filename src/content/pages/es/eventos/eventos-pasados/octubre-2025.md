@@ -39,7 +39,7 @@ Tuvimos el placer de escuchar a **Pablo Melchor** en la **Llibreria +Bernat** en
 
 ### 💻 ¿Cómo hacer que la IA sea segura?
 
-[AI Safety Barcelona](https://www.aisafetybcn.org/) organizó una charla técnica con dos ponentes en la **Universitat de Barcelona**. Los ponentes **Alejandro Tlaie** (Pour Demain) y **Pablo Moreno** (Xanadu AI y VRAIN) compartieron sus reflexiones sobre **cómo evaluar y mitigar los riesgos de los sistemas de IA avanzada**, y respondieron a algunas preguntas muy interesantes del público.
+[AI Safety Barcelona](https://aisafetybcn.org/es) organizó una charla técnica con dos ponentes en la **Universitat de Barcelona**. Los ponentes **Alejandro Tlaie** (Pour Demain) y **Pablo Moreno** (Xanadu AI y VRAIN) compartieron sus reflexiones sobre **cómo evaluar y mitigar los riesgos de los sistemas de IA avanzada**, y respondieron a algunas preguntas muy interesantes del público.
 
 ¡Muchas **gracias** al equipo de AI Safety BCN por organizarlo y a todos los que vinisteis y participasteis!
 

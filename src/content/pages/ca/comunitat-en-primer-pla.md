@@ -35,13 +35,13 @@ Forats negres. Armes nuclears. Ramaderia industrial. [Pablo Rosado](https://pabl
 <div class="cols">
 <div class="col center" style="--start: 1; --span: 6">
 
-![Retrat de David Bravo amb el logotip d’AI Safety Barcelona](/images/spotlight-david.jpg)
+![Foto de grup de la comunitat d’AI Safety Barcelona amb el logotip d’AI Safety Barcelona](/images/spotlight-david.jpg)
 
 ### AI Safety Barcelona
 
-Com mantenim la IA avançada sota control humà? [David Bravo](https://www.linkedin.com/in/david-bravo-comas) creu que Barcelona pot ajudar a respondre-ho. Com a director d'[AI Safety Barcelona](https://www.aisafetybcn.org/), reuneix estudiants i investigadors a les universitats de la ciutat amb tallers, clubs de lectura, hackatons i suport professional. Si t'interessa una carrera en seguretat de la IA, aquest és el lloc per començar.
+Com mantenim la IA avançada sota control? [AI Safety Barcelona](https://aisafetybcn.org/ca) és la resposta de Barcelona. Va néixer en bona part d'EA Barcelona, al principi liderada per en [Chengheng Li Chen](https://www.linkedin.com/in/chengheng-li/), i ara la porta un [equip d'organitzadors](https://aisafetybcn.org/ca/about), amb en [David Bravo](https://www.linkedin.com/in/david-bravo-comas) com a director. Acosten el talent de la ciutat a la seguretat de la IA amb tallers, cursos, hackatons i suport professional. Si t'interessa una carrera en seguretat de la IA, aquest és el lloc per començar.
 
-<a class="button" href="https://www.aisafetybcn.org/">Coneix AI Safety Barcelona</a>
+<a class="button" href="https://aisafetybcn.org/ca">Coneix AI Safety Barcelona</a>
 
 </div>
 <div class="col center" style="--start: 7; --span: 6">

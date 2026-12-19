@@ -143,7 +143,7 @@ Tant si vols fer networking, construir o créixer, les nostres sessions de cowor
 
 ### 🤖 Una immersió en la IA generativa a 42 Barcelona
 
-[AI Safety Barcelona](https://www.aisafetybcn.org/) va organitzar una xerrada especial i molt enriquidora a l'innovador **campus de 42 Barcelona**. La sessió va explorar la **IA generativa**: com es construeixen els models més avançats i els riscos complexos que comporten.
+[AI Safety Barcelona](https://aisafetybcn.org/ca) va organitzar una xerrada especial i molt enriquidora a l'innovador **campus de 42 Barcelona**. La sessió va explorar la **IA generativa**: com es construeixen els models més avançats i els riscos complexos que comporten.
 
 L'esdeveniment fins i tot va incloure **demostracions de jailbreaking** en directe, que van oferir als assistents una visió pràctica de les vulnerabilitats i els punts forts de la tecnologia. **Moltes gràcies** a l'equip d'AI Safety BCN per l'organització i a tothom qui hi va venir i participar!
 

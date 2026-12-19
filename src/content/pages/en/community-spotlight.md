@@ -35,11 +35,11 @@ Black holes. Nuclear weapons. Factory farming. [Pablo Rosado](https://pablorosad
 <div class="cols">
 <div class="col center" style="--start: 1; --span: 6">
 
-![Portrait of David Bravo with the AI Safety Barcelona logo](/images/spotlight-david.jpg)
+![Group photo of the AI Safety Barcelona community with the AI Safety Barcelona logo](/images/spotlight-david.jpg)
 
 ### AI Safety Barcelona
 
-How do we keep advanced AI under human control? [David Bravo](https://www.linkedin.com/in/david-bravo-comas) thinks Barcelona can help answer that. As Director of [AI Safety Barcelona](https://www.aisafetybcn.org/), he brings students and researchers together at the city's universities for workshops, reading clubs, hackathons and career support. If you are curious about a career in AI safety, this is where to start.
+How do we keep advanced AI under control? [AI Safety Barcelona](https://www.aisafetybcn.org/) is Barcelona's answer. It emerged largely from EA Barcelona, initially led by [Chengheng Li Chen](https://www.linkedin.com/in/chengheng-li/), and is now run by a [team of organisers](https://aisafetybcn.org/about), with [David Bravo](https://www.linkedin.com/in/david-bravo-comas) as Director. They bring the city's talent into AI safety through workshops, courses, hackathons and career support. If you are curious about a career in AI safety, this is where to start.
 
 <a class="button" href="https://www.aisafetybcn.org/">Meet AI Safety Barcelona</a>
 
