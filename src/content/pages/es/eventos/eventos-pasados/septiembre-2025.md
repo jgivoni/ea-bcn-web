@@ -21,7 +21,7 @@ key: "past-2025-09"
 
 Este mes queríamos celebrar el increíble trabajo de [Pablo Rosado](https://www.linkedin.com/in/pabloarosado/), miembro desde hace mucho tiempo y cofundador de EA Barcelona.
 
-Como muchos ya sabéis, Pablo tiene un **canal de YouTube llamado** [_Altrufísica_](https://www.youtube.com/@altrufisica) en el que combina la **divulgación científica con el altruismo** para generar aún más impacto positivo fuera de su trabajo, que ya tiene mucho impacto, en [Our World In Data](https://ourworldindata.org/).
+Como muchos ya sabéis, Pablo tiene un **canal de YouTube llamado** [_AltruFísica_](https://www.youtube.com/@altrufisica) en el que combina la **divulgación científica con el altruismo** para generar aún más impacto positivo fuera de su trabajo, que ya tiene mucho impacto, en [Our World In Data](https://ourworldindata.org/).
 
 Os hablamos de Pablo porque acaba de terminar su **vídeo más difícil hasta ahora**, y es **imprescindible**. Aborda una de las preguntas más habituales y polémicas de quienes se muestran escépticos con el bienestar animal: **"¿De verdad viven tan mal los animales de granja?"**
 

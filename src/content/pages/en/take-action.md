@@ -41,4 +41,6 @@ We believe you can have the biggest impact by carefully leveraging your career, 
 
 </div>
 
+Ready to make giving a habit? Consider the [10% Pledge](https://www.givingwhatwecan.org/pledge): a promise to give at least a tenth of your income to effective charities. Many of our members have already taken it.
+
 <a class="button" href="/get-involved">I want to get involved</a>

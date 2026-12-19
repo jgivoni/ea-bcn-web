@@ -55,7 +55,7 @@ We have been using Meetup as our main events platform for a while now, but given
 
 ### La cruda verdad detrás de la carne (The harsh truth behind the meat industry)
 
-[Pablo Rosado](https://pablorosado.com/es/), community member and YouTuber known by his channel name “[_Altrufísica_](https://www.youtube.com/@altrufisica)”, bites the bullet (not the chicken!) and delves into the many serious problems caused by the factory farming industry. While the video isn’t for the faint-hearted, it is incredibly informative, coherent and often original and quite moving. You can watch it [here](https://www.youtube.com/watch?v=3DKWdoIzQvE) (English subtitles available).
+[Pablo Rosado](https://pablorosado.com/es/), community member and YouTuber known by his channel name “[_AltruFísica_](https://www.youtube.com/@altrufisica)”, bites the bullet (not the chicken!) and delves into the many serious problems caused by the factory farming industry. While the video isn’t for the faint-hearted, it is incredibly informative, coherent and often original and quite moving. You can watch it [here](https://www.youtube.com/watch?v=3DKWdoIzQvE) (English subtitles available).
 
 </div>
 

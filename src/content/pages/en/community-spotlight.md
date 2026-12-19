@@ -21,13 +21,13 @@ EA Barcelona is more than its events. Our members build things: a giving platfor
 </div>
 <div class="col center" style="--start: 7; --span: 6">
 
-![Portrait of Pablo Rosado with a still from his Altrufísica channel](/images/spotlight-pablo.jpg)
+![Portrait of Pablo Rosado with a still from his AltruFísica channel](/images/spotlight-pablo.jpg)
 
-### Altrufísica
+### AltruFísica
 
-Black holes. Astrology. Nuclear weapons. Factory farming. [Pablo Rosado](https://www.linkedin.com/in/pabloarosado/) has made a video about each of them. By day he is Principal Data Scientist at Our World in Data. The rest of the time he writes, films and edits [Altrufísica](https://www.youtube.com/@altrufisica), a Spanish YouTube channel that asks how science and data can make the world better. More than 7,000 people have subscribed so far.
+Black holes. Nuclear weapons. Factory farming. [Pablo Rosado](https://pablorosado.com) has made a video about each of them. An astrophysicist by training, he is now [Principal Data Scientist](https://ourworldindata.org/team/pablo-rosado) at Our World in Data. He also writes, films and edits [AltruFísica](https://www.youtube.com/@altrufisica), a Spanish YouTube channel on how science and data can make the world better, which has reached hundreds of thousands of people.
 
-<a class="button" href="https://www.youtube.com/@altrufisica">Watch Altrufísica</a>
+<a class="button" href="https://www.youtube.com/@altrufisica">Watch AltruFísica</a>
 
 </div>
 </div>

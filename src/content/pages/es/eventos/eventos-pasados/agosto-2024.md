@@ -55,7 +55,7 @@ Llevamos un tiempo utilizando Meetup como nuestra plataforma principal de evento
 
 ### La cruda verdad detrás de la carne
 
-[Pablo Rosado](https://pablorosado.com/es/), miembro de la comunidad y youtuber conocido por el nombre de su canal “[_Altrufísica_](https://www.youtube.com/@altrufisica)”, coge el toro por los cuernos (¡sin comérselo!) y profundiza en los muchos y graves problemas que causa la industria de la ganadería industrial. Si bien el video no es apto para débiles de corazón, es increíblemente informativo, coherente y, a menudo, original y bastante conmovedor. Puedes verlo [aquí](https://www.youtube.com/watch?v=3DKWdoIzQvE) (subtítulos en inglés disponibles).
+[Pablo Rosado](https://pablorosado.com/es/), miembro de la comunidad y youtuber conocido por el nombre de su canal “[_AltruFísica_](https://www.youtube.com/@altrufisica)”, coge el toro por los cuernos (¡sin comérselo!) y profundiza en los muchos y graves problemas que causa la industria de la ganadería industrial. Si bien el video no es apto para débiles de corazón, es increíblemente informativo, coherente y, a menudo, original y bastante conmovedor. Puedes verlo [aquí](https://www.youtube.com/watch?v=3DKWdoIzQvE) (subtítulos en inglés disponibles).
 
 </div>
 

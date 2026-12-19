@@ -41,4 +41,6 @@ Creiem que pots tenir el màxim impacte aprofitant amb cura la teva carrera, els
 
 </div>
 
+Vols fer de donar un hàbit? Pensa en el [compromís del 10%](https://www.givingwhatwecan.org/pledge): la promesa de donar almenys una desena part dels teus ingressos a organitzacions benèfiques eficaces. Molts dels nostres membres ja l'han fet.
+
 <a class="button" href="/ca/participa">Vull implicar-me</a>

@@ -21,7 +21,7 @@ September was an **incredible month** for our community! From **kicking off our 
 
 This month, we wanted to celebrate the incredible work of our long-time member and co-founder of EA Barcelona, [Pablo Rosado](https://www.linkedin.com/in/pabloarosado/).
 
-As many of you know, Pablo has a **YouTube channel called** [_Altrufísica_](https://www.youtube.com/@altrufisica) where he combines **science outreach with altruism** to generate even more positive impact outside of his already impactful job at [Our World In Data](https://ourworldindata.org/).
+As many of you know, Pablo has a **YouTube channel called** [_AltruFísica_](https://www.youtube.com/@altrufisica) where he combines **science outreach with altruism** to generate even more positive impact outside of his already impactful job at [Our World In Data](https://ourworldindata.org/).
 
 We’re bringing Pablo to your attention because he just finished creating his **most challenging video yet**, and it's an absolute **must-watch**. It tackles one of the most common and controversial questions posed by animal welfare sceptics: **"Do farm animals really live that badly?"**
 

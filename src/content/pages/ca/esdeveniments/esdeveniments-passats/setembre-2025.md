@@ -21,7 +21,7 @@ El setembre va ser un **mes increïble** per a la nostra comunitat! Des de **l'i
 
 Aquest mes volíem celebrar la feina increïble d'en [Pablo Rosado](https://www.linkedin.com/in/pabloarosado/), membre de la comunitat des de fa molt de temps i cofundador d'EA Barcelona.
 
-Com molts ja sabeu, en Pablo té un **canal de YouTube anomenat** [_Altrufísica_](https://www.youtube.com/@altrufisica) on combina la **divulgació científica amb l'altruisme** per generar encara més impacte positiu fora de la seva feina, que ja té molt d'impacte, a [Our World In Data](https://ourworldindata.org/).
+Com molts ja sabeu, en Pablo té un **canal de YouTube anomenat** [_AltruFísica_](https://www.youtube.com/@altrufisica) on combina la **divulgació científica amb l'altruisme** per generar encara més impacte positiu fora de la seva feina, que ja té molt d'impacte, a [Our World In Data](https://ourworldindata.org/).
 
 Us parlem d'en Pablo perquè acaba de crear el seu **vídeo més exigent fins ara**, i és **imprescindible**. Aborda una de les preguntes més habituals i controvertides que plantegen els escèptics del benestar animal: **"De debò viuen tan malament els animals de granja?"**
 

@@ -41,4 +41,6 @@ Creemos que puedes tener el mayor impacto si aprovechas al máximo tu carrera, t
 
 </div>
 
+¿Quieres que donar sea un hábito? Piensa en el [compromiso del 10%](https://www.givingwhatwecan.org/pledge): la promesa de donar al menos una décima parte de tus ingresos a organizaciones benéficas eficaces. Muchos de nuestros miembros ya lo han hecho.
+
 <a class="button" href="/es/participa">Quiero involucrarme</a>

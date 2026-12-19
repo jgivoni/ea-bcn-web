@@ -21,13 +21,13 @@ EA Barcelona es mucho más que sus eventos. Nuestros miembros crean cosas: una p
 </div>
 <div class="col center" style="--start: 7; --span: 6">
 
-![Retrato de Pablo Rosado con una imagen de su canal Altrufísica](/images/spotlight-pablo.jpg)
+![Retrato de Pablo Rosado con una imagen de su canal AltruFísica](/images/spotlight-pablo.jpg)
 
-### Altrufísica
+### AltruFísica
 
-Agujeros negros. Astrología. Armas nucleares. Ganadería industrial. [Pablo Rosado](https://www.linkedin.com/in/pabloarosado/) ha hecho un vídeo sobre cada uno de estos temas. De día es científico de datos principal en Our World in Data. El resto del tiempo escribe, graba y edita [Altrufísica](https://www.youtube.com/@altrufisica), un canal de YouTube que se pregunta cómo la ciencia y los datos pueden mejorar el mundo. Ya tiene más de 7.000 suscriptores.
+Agujeros negros. Armas nucleares. Ganadería industrial. [Pablo Rosado](https://pablorosado.com) ha hecho un vídeo sobre cada uno de estos temas. Astrofísico de formación, ahora es [científico de datos principal](https://ourworldindata.org/team/pablo-rosado) en Our World in Data. También escribe, graba y edita [AltruFísica](https://www.youtube.com/@altrufisica), un canal de YouTube sobre cómo la ciencia y los datos pueden mejorar el mundo, que ha llegado a cientos de miles de personas.
 
-<a class="button" href="https://www.youtube.com/@altrufisica">Mira Altrufísica</a>
+<a class="button" href="https://www.youtube.com/@altrufisica">Mira AltruFísica</a>
 
 </div>
 </div>
