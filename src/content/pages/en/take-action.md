@@ -15,7 +15,7 @@ We believe you can have the biggest impact by carefully leveraging your career, 
 
 ### Do good with your career
 
-[https://80000hours.org/](https://80000hours.org/)
+[80,000 Hours](https://80000hours.org/) gives free, research-based advice on finding a career that helps solve the world's most pressing problems.
 
 </div>
 
@@ -25,7 +25,7 @@ We believe you can have the biggest impact by carefully leveraging your career, 
 
 ### Do good with your donations
 
-[https://www.givingwhatwecan.org/](https://www.givingwhatwecan.org/)
+Many of our members have taken the [10% Pledge](https://www.givingwhatwecan.org/pledge) to give at least a tenth of their income to effective charities.
 
 </div>
 
@@ -35,12 +35,10 @@ We believe you can have the biggest impact by carefully leveraging your career, 
 
 ### Do good as a volunteer
 
-[https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/](https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/)
+Not all volunteering helps equally. This [guide from 80,000 Hours](https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/) shows how to choose where your time does the most good.
 
 </div>
 
 </div>
-
-Ready to make giving a habit? Consider the [10% Pledge](https://www.givingwhatwecan.org/pledge): a promise to give at least a tenth of your income to effective charities. Many of our members have already taken it.
 
 <a class="button" href="/get-involved">I want to get involved</a>

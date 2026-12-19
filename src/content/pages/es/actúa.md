@@ -15,7 +15,7 @@ Creemos que puedes tener el mayor impacto si aprovechas al máximo tu carrera, t
 
 ### Con tu carrera
 
-[https://80000hours.org/](https://80000hours.org/)
+[80,000 Hours](https://80000hours.org/) ofrece asesoramiento gratuito y basado en la investigación para encontrar una carrera que ayude a resolver los problemas más urgentes del mundo.
 
 </div>
 
@@ -25,7 +25,7 @@ Creemos que puedes tener el mayor impacto si aprovechas al máximo tu carrera, t
 
 ### Con tus donaciones
 
-[https://www.givingwhatwecan.org/](https://www.givingwhatwecan.org/)
+Muchos de nuestros miembros han hecho el [compromiso del 10%](https://www.givingwhatwecan.org/pledge) de donar al menos una décima parte de sus ingresos a organizaciones benéficas eficaces.
 
 </div>
 
@@ -35,12 +35,10 @@ Creemos que puedes tener el mayor impacto si aprovechas al máximo tu carrera, t
 
 ### Con el voluntariado
 
-[https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/](https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/)
+No todo el voluntariado ayuda igual. Esta [guía de 80,000 Hours](https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/) explica cómo elegir dónde tu tiempo hace más bien.
 
 </div>
 
 </div>
-
-¿Quieres que donar sea un hábito? Piensa en el [compromiso del 10%](https://www.givingwhatwecan.org/pledge): la promesa de donar al menos una décima parte de tus ingresos a organizaciones benéficas eficaces. Muchos de nuestros miembros ya lo han hecho.
 
 <a class="button" href="/es/participa">Quiero involucrarme</a>

@@ -15,7 +15,7 @@ Creiem que pots tenir el màxim impacte aprofitant amb cura la teva carrera, els
 
 ### Fes el bé amb la teva carrera
 
-[https://80000hours.org/](https://80000hours.org/)
+[80,000 Hours](https://80000hours.org/) ofereix assessorament gratuït i basat en la recerca per trobar una carrera que ajudi a resoldre els problemes més urgents del món.
 
 </div>
 
@@ -25,7 +25,7 @@ Creiem que pots tenir el màxim impacte aprofitant amb cura la teva carrera, els
 
 ### Fes el bé amb les teves donacions
 
-[https://www.givingwhatwecan.org/](https://www.givingwhatwecan.org/)
+Molts dels nostres membres han fet el [compromís del 10%](https://www.givingwhatwecan.org/pledge) de donar almenys una desena part dels seus ingressos a organitzacions benèfiques eficaces.
 
 </div>
 
@@ -35,12 +35,10 @@ Creiem que pots tenir el màxim impacte aprofitant amb cura la teva carrera, els
 
 ### Fes el bé a través del voluntariat
 
-[https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/](https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/)
+No tot el voluntariat ajuda igual. Aquesta [guia de 80,000 Hours](https://80000hours.org/2012/10/how-to-be-a-high-impact-volunteer/) explica com triar on el teu temps fa més bé.
 
 </div>
 
 </div>
-
-Vols fer de donar un hàbit? Pensa en el [compromís del 10%](https://www.givingwhatwecan.org/pledge): la promesa de donar almenys una desena part dels teus ingressos a organitzacions benèfiques eficaces. Molts dels nostres membres ja l'han fet.
 
 <a class="button" href="/ca/participa">Vull implicar-me</a>
