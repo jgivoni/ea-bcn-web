@@ -14,6 +14,8 @@ Actualment, EA Barcelona funciona íntegrament amb voluntaris. No sempre ha esta
 - En [Jakob Givoni](https://www.linkedin.com/in/jakob-givoni-173319/), encarregat del web
 - …i molts altres membres de la comunitat, que organitzen esdeveniments, fan xerrades i donen un cop de mà
 
+Molts dels nostres membres també tenen projectes propis. Coneix-ne alguns a [la comunitat en primer pla](/ca/comunitat-en-primer-pla).
+
 Vols unir-te a ells? Llegeix [com pots col·laborar](/ca/participa).
 
 També pots [trobar altres persones d’EA a Barcelona](https://forum.effectivealtruism.org/people-directory?query=Barcelona) al directori de persones del fòrum d’EA.

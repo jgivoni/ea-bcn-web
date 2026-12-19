@@ -1,0 +1,60 @@
+---
+title: "La comunidad en primer plano"
+key: "community-spotlight"
+---
+
+# Hecho en EA Barcelona
+
+EA Barcelona es mucho más que sus eventos. Nuestros miembros crean cosas: una plataforma de donaciones, un canal de YouTube, una comunidad de seguridad de la IA, un boletín. Cada una lleva las ideas del altruismo eficaz un poco más lejos. Aquí tienes algunas.
+
+<div class="cols">
+<div class="col center" style="--start: 1; --span: 6">
+
+![Retrato de Guillem Lajara con el logotipo de Karoteno](/images/spotlight-guillem.jpg)
+
+### Karoteno
+
+[Guillem Lajara](https://www.linkedin.com/in/guillem-lr/) quiere que donar de forma eficaz sea tan normal en España como donar. Por eso creó [Karoteno](https://karoteno.org/), una fundación llevada por voluntarios que no cobra comisiones. Eliges una causa, y tu donación va a los proyectos que evaluadores expertos como GiveWell consideran más eficaces. Además, desgrava en España. Su primera campaña de diciembre recaudó más de 6.000 €.
+
+<a class="button" href="https://karoteno.org/">Dona con Karoteno</a>
+
+</div>
+<div class="col center" style="--start: 7; --span: 6">
+
+![Retrato de Pablo Rosado con una imagen de su canal Altrufísica](/images/spotlight-pablo.jpg)
+
+### Altrufísica
+
+Agujeros negros. Astrología. Armas nucleares. Ganadería industrial. [Pablo Rosado](https://www.linkedin.com/in/pabloarosado/) ha hecho un vídeo sobre cada uno de estos temas. De día es científico de datos principal en Our World in Data. El resto del tiempo escribe, graba y edita [Altrufísica](https://www.youtube.com/@altrufisica), un canal de YouTube que se pregunta cómo la ciencia y los datos pueden mejorar el mundo. Ya tiene más de 7.000 suscriptores.
+
+<a class="button" href="https://www.youtube.com/@altrufisica">Mira Altrufísica</a>
+
+</div>
+</div>
+
+<div class="cols">
+<div class="col center" style="--start: 1; --span: 6">
+
+![Retrato de David Bravo con el logotipo de AI Safety Barcelona](/images/spotlight-david.jpg)
+
+### AI Safety Barcelona
+
+¿Cómo mantenemos la IA avanzada bajo control humano? [David Bravo](https://www.linkedin.com/in/david-bravo-comas) cree que Barcelona puede ayudar a responderlo. Como director de [AI Safety Barcelona](https://www.aisafetybcn.org/), reúne a estudiantes e investigadores en las universidades de la ciudad con talleres, clubes de lectura, hackatones y apoyo profesional. Si te interesa una carrera en seguridad de la IA, este es el lugar para empezar.
+
+<a class="button" href="https://www.aisafetybcn.org/">Conoce AI Safety Barcelona</a>
+
+</div>
+<div class="col center" style="--start: 7; --span: 6">
+
+![Retrato de Björn Olafsson con el logotipo de More Than Meats The Eye](/images/spotlight-bjorn.jpg)
+
+### More Than Meats The Eye
+
+«Los flexitarianos no existen». «El Ozempic puede reducir el consumo de carne, pero hay una trampa». [Björn Olafsson](https://www.linkedin.com/in/bjorn-johann-olafsson/) dejó de comer animales a los diez años. Ahora investiga qué hace realmente que la gente coma menos carne, y su boletín [More Than Meats The Eye](https://morethanmeatstheeye.substack.com/) convierte las conclusiones en lecturas breves y sorprendentes para más de 1.000 suscriptores (en inglés).
+
+<a class="button" href="https://morethanmeatstheeye.substack.com/">Lee el boletín</a>
+
+</div>
+</div>
+
+¿Conoces a algún miembro de nuestra comunidad con un proyecto que debería estar aquí? Escríbenos a [effectivealtruismbarcelona@gmail.com](mailto:effectivealtruismbarcelona@gmail.com).

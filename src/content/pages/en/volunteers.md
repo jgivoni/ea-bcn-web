@@ -14,6 +14,8 @@ EA Barcelona is currently run entirely by volunteers. It wasn’t always so: rea
 - [Jakob Givoni](https://www.linkedin.com/in/jakob-givoni-173319/), website maintainer
 - …and many more members of the community, who host events, give talks and lend a hand
 
+Many of our members also run projects of their own. Meet some of them in our [community spotlight](/community-spotlight).
+
 Would you like to join them? Read [how to get involved](/get-involved).
 
 You can also [find other EA people in Barcelona](https://forum.effectivealtruism.org/people-directory?query=Barcelona) in the EA Forum people directory.

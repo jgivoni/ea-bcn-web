@@ -238,7 +238,12 @@
   }
 
   /* Cards (photo with a heading) and galleries (only photos) crop to squares, as on the old site, so the row lines up. */
-  .prose .col:has(> h3, > h4) img,
+  /* Two rules: a browser drops a whole selector list when one selector is invalid. */
+  .prose .col:has(> h3, > h4) img {
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+
   .prose .cols:not(:has(h2, h3, h4, ul, ol, iframe, p:not(:has(img)))) img {
     aspect-ratio: 1;
     object-fit: cover;
