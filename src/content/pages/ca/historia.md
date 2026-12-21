@@ -9,11 +9,11 @@ EA Barcelona va començar com un grup de trobades informals i ha crescut fins a 
 
 ## 2021–2022: Unes trobades informals
 
-El grup va néixer cap al 2021–2022 com un grup de trobades informals, dirigit per en Sam Baskeyfield, en Pablo Rosado i la [Melanie Brennan](https://www.linkedin.com/in/melanie-anne-brennan/). La Melanie és la fundadora que més l’ha marcat: el 2023 va fer reviure el grup, va aconseguir el primer ajut i, al començament, el va dirigir sola.
+El grup va néixer cap al 2021–2022 com un grup de trobades informals, dirigit per en Sam Baskeyfield, en Pablo Rosado i la [Melanie Brennan](https://www.linkedin.com/in/melanie-anne-brennan/). La Melanie és la fundadora que més l’ha marcat: el 2023 va fer reviure el grup i va aconseguir el primer ajut.
 
 ## 2023: El grup torna a la vida
 
-El maig del 2023 el grup va rebre el seu primer ajut, de l’EA Infrastructure Fund, per a una persona a temps parcial dedicada a construir comunitat. La Melanie va assumir aquest paper, amb l’ajuda de voluntaris, i al començament va dirigir el grup sola. El grup estava gairebé inactiu, de manera que l’objectiu era tornar-lo visible i actiu. Vam organitzar xerrades introductòries, debats, sessions de coworking i trobades socials, i vam refer l’essencial: una comunitat de WhatsApp i una pàgina de Facebook. A finals d’any teníem uns 20 membres actius i unes 50 persones a la xarxa més àmplia.
+El maig del 2023 el grup va rebre el seu primer ajut, de l’EA Infrastructure Fund, per a una persona a temps parcial dedicada a construir comunitat. La Melanie va assumir aquest paper, amb el suport d’en Pablo Rosado i d’altres voluntaris. El grup estava gairebé inactiu, de manera que l’objectiu era tornar-lo visible i actiu. Vam organitzar xerrades introductòries, debats, sessions de coworking i trobades socials, i vam refer l’essencial: una comunitat de WhatsApp i una pàgina de Facebook. A finals d’any teníem uns 20 membres actius i unes 50 persones a la xarxa més àmplia.
 
 ## 2024: Aprofundir
 

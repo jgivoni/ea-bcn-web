@@ -9,11 +9,11 @@ EA Barcelona began as a casual meetup group and grew into a lively local communi
 
 ## 2021–2022: A casual meetup
 
-The group began around 2021–2022 as a casual meetup, led by Sam Baskeyfield, Pablo Rosado and [Melanie Brennan](https://www.linkedin.com/in/melanie-anne-brennan/). Melanie is the founder who shaped it most: she brought the group back to life in 2023, secured its first grant and led it on her own at first.
+The group began around 2021–2022 as a casual meetup, led by Sam Baskeyfield, Pablo Rosado and [Melanie Brennan](https://www.linkedin.com/in/melanie-anne-brennan/). Melanie is the founder who shaped it most: she brought the group back to life in 2023 and secured its first grant.
 
 ## 2023: A group comes back to life
 
-In May 2023 the group received its first grant, from the EA Infrastructure Fund, for a part-time community builder. Melanie took on the role, with help from volunteers, and led the group on her own at first. The group had been almost dormant, so the aim was to make it visible and active again. We ran introductory talks, discussions, coworking sessions and social meetups, and rebuilt the basics: a WhatsApp community and a Facebook page. By the end of the year we had about 20 active members and about 50 people in the wider network.
+In May 2023 the group received its first grant, from the EA Infrastructure Fund, for a part-time community builder. Melanie took on the role, supported by Pablo Rosado and other volunteers. The group had been almost dormant, so the aim was to make it visible and active again. We ran introductory talks, discussions, coworking sessions and social meetups, and rebuilt the basics: a WhatsApp community and a Facebook page. By the end of the year we had about 20 active members and about 50 people in the wider network.
 
 ## 2024: Going deeper
 

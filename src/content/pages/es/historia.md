@@ -9,11 +9,11 @@ EA Barcelona empezó como un grupo de encuentros informales y ha crecido hasta s
 
 ## 2021–2022: Unos encuentros informales
 
-El grupo nació hacia 2021–2022 como un grupo de encuentros informales, dirigido por Sam Baskeyfield, Pablo Rosado y [Melanie Brennan](https://www.linkedin.com/in/melanie-anne-brennan/). Melanie es la fundadora que más lo ha marcado: en 2023 hizo revivir el grupo, consiguió la primera ayuda y, al principio, lo dirigió sola.
+El grupo nació hacia 2021–2022 como un grupo de encuentros informales, dirigido por Sam Baskeyfield, Pablo Rosado y [Melanie Brennan](https://www.linkedin.com/in/melanie-anne-brennan/). Melanie es la fundadora que más lo ha marcado: en 2023 hizo revivir el grupo y consiguió la primera ayuda.
 
 ## 2023: El grupo vuelve a la vida
 
-En mayo de 2023 el grupo recibió su primera ayuda, del EA Infrastructure Fund, para una persona a tiempo parcial dedicada a construir comunidad. Melanie asumió ese papel, con la ayuda de voluntarios, y al principio dirigió el grupo sola. El grupo estaba casi inactivo, así que el objetivo era volver a hacerlo visible y activo. Organizamos charlas introductorias, debates, sesiones de coworking y encuentros sociales, y rehicimos lo esencial: una comunidad de WhatsApp y una página de Facebook. A finales de año teníamos unos 20 miembros activos y unas 50 personas en la red más amplia.
+En mayo de 2023 el grupo recibió su primera ayuda, del EA Infrastructure Fund, para una persona a tiempo parcial dedicada a construir comunidad. Melanie asumió ese papel, con el apoyo de Pablo Rosado y otros voluntarios. El grupo estaba casi inactivo, así que el objetivo era volver a hacerlo visible y activo. Organizamos charlas introductorias, debates, sesiones de coworking y encuentros sociales, y rehicimos lo esencial: una comunidad de WhatsApp y una página de Facebook. A finales de año teníamos unos 20 miembros activos y unas 50 personas en la red más amplia.
 
 ## 2024: Profundizar
 
